@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "primary-container": "#1e3a8a",
+        "on-tertiary-container": "#e1f2ff",
+        "surface-container-low": "#111827",
+        "secondary-fixed-dim": "#ffb2bf",
+        "surface-tint": "#38bdf8",
+        "on-tertiary-fixed": "#001e2c",
+        "primary": "#38bdf8",
+        "surface-variant": "#1f293d",
+        "surface-container-lowest": "#070b12",
+        "inverse-primary": "#0053db",
+        "secondary": "#ff2d75",
+        "on-secondary-fixed": "#3f0016",
+        "on-surface-variant": "#94a3b8",
+        "surface-container-high": "#1e293b",
+        "secondary-container": "#ff2d75",
+        "tertiary": "#38bdf8",
+        "on-secondary-container": "#ffffff",
+        "background": "#0a0e17",
+        "tertiary-fixed": "#c4e7ff",
+        "surface": "#0a0e17",
+        "on-primary-container": "#dbeafe",
+        "tertiary-fixed-dim": "#7bd0ff",
+        "on-error-container": "#ffdad6",
+        "surface-dim": "#0a0e17",
+        "on-primary-fixed-variant": "#003ea8",
+        "surface-container": "#141c2c",
+        "on-tertiary-fixed-variant": "#004c69",
+        "on-secondary-fixed-variant": "#90003b",
+        "on-tertiary": "#00354a",
+        "tertiary-container": "#0369a1",
+        "on-secondary": "#ffffff",
+        "on-background": "#f8fafc",
+        "on-primary": "#0a0e17",
+        "error-container": "#93000a",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-on-surface": "#1e293b",
+        "surface-bright": "#1e293b",
+        "surface-container-highest": "#28354c",
+        "error": "#ffb4ab",
+        "inverse-surface": "#f1f5f9",
+        "secondary-fixed": "#ffd9de",
+        "outline": "#475569",
+        "on-error": "#690005",
+        "on-primary-fixed": "#00174b",
+        "primary-fixed": "#dbe1ff",
+        "outline-variant": "#334155",
+        "on-surface": "#f8fafc"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.375rem",
+        "lg": "0.625rem",
+        "xl": "1rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-2xl": "4rem",
+        "space-md": "1rem",
+        "margin-mobile": "1rem",
+        "space-xs": "0.25rem",
+        "margin": "2.5rem",
+        "space-sm": "0.5rem",
+        "space-lg": "1.5rem",
+        "gutter-mobile": "1rem",
+        "space-xl": "3rem",
+        "gutter": "1.5rem"
+      },
+      "fontFamily": {
+        "headline-lg": ["Montserrat", "sans-serif"],
+        "headline-md": ["Montserrat", "sans-serif"],
+        "headline-sm": ["Montserrat", "sans-serif"],
+        "display": ["Montserrat", "sans-serif"],
+        "body-md": ["Plus Jakarta Sans", "sans-serif"],
+        "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+        "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+        "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+        "label-md": ["Plus Jakarta Sans", "sans-serif"],
+        "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+        "title-lg": ["Montserrat", "sans-serif"],
+        "title-md": ["Montserrat", "sans-serif"]
+      }
+    }
+  }
+}</script></head><body class="bg-background font-body-md text-on-surface selection:bg-secondary selection:text-white antialiased overflow-x-hidden"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-[#0a0e17]/85 backdrop-blur-xl border-b border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.5)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between"><a class="flex items-center text-on-surface select-none group" data-path="home" href="#"><span class="font-display text-2xl md:text-3xl font-extrabold tracking-tight text-white group-hover:text-primary transition-colors">Shoees</span><span class="font-display text-2xl md:text-3xl text-secondary font-extrabold leading-none ml-0.5">.</span></a><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" data-path="home" href="#">Home</a><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" data-path="about" href="#tentang">About</a><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" data-path="services" href="#layanan">Services</a><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" data-path="news" href="#berita">News</a><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" href="#testimoni">Community</a><a class="text-sm font-semibold text-on-surface-variant hover:text-white transition-colors py-space-xs" data-path="contact" href="#kontak">Contact</a></nav><div class="flex items-center gap-space-md"><button class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-secondary to-pink-600 text-white font-semibold text-xs tracking-wider uppercase hover:shadow-[0_0_20px_rgba(255,45,117,0.6)] transition-all transform hover:-translate-y-0.5" onclick="openCatalogModal()">Katalog 2025</button><div class="w-9 h-9 rounded-full bg-surface-container-high border border-white/10 flex items-center justify-center text-primary shadow-[0_0_12px_rgba(56,189,248,0.25)]"><span class="material-symbols-outlined text-[19px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Quick Actions Bar -->
+<section class="w-full bg-surface-container-lowest">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin py-4 flex flex-wrap items-center justify-between gap-4">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-tertiary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<a class="hover:text-tertiary transition-colors" href="#">Katalog Sepatu</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<a class="hover:text-tertiary transition-colors" href="#">Urban Kinetic Series</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-on-surface font-semibold">Aura 01 Kinetic</span>
+</nav>
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-tertiary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+          Batch 2025 Ready Stock
+        </span>
+<button class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" id="wishlistBtn" onclick="toggleWishlist()">
+<span class="material-symbols-outlined text-base" id="wishlistIcon">favorite_border</span>
+<span class="font-label-sm text-label-sm hidden sm:inline">Simpan</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main Product Detail Canvas (Desktop 12-Column Editorial Grid) -->
+<section class="w-full py-8 md:py-12 bg-surface">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left: Sticky Gallery & Multi-Angle Showcase (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-5 sticky top-24">
+<!-- Main Hero Display Stage -->
+<div class="relative w-full aspect-[4/3] rounded-xl bg-surface-container-low overflow-hidden group shadow-xl">
+<!-- Lighting Atmosphere Glow -->
+<div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-secondary-container/25 blur-3xl pointer-events-none"></div>
+<!-- Authentic Heritage Pill Badge -->
+<div class="absolute top-4 left-4 z-20 flex flex-col gap-2">
+<span class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-surface-container-lowest/80 backdrop-blur-md text-on-surface font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm text-secondary">verified</span>
+                Cibaduyut Heritage x Modern Biomechanics
+              </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-container/90 text-on-secondary-container font-label-sm text-label-sm w-fit uppercase font-bold">
+                Drop #01 Flagship
+              </span>
+</div>
+<!-- Dynamic 360 & Zoom triggers -->
+<div class="absolute top-4 right-4 z-20 flex items-center gap-2">
+<button class="p-2.5 rounded bg-surface-container-lowest/80 backdrop-blur-md text-on-surface hover:text-tertiary transition-colors" onclick="zoomImage()" title="Zoom Detail">
+<span class="material-symbols-outlined text-lg">zoom_in</span>
+</button>
+<button class="px-3 py-1.5 rounded bg-surface-container-lowest/80 backdrop-blur-md text-tertiary font-label-sm text-label-sm uppercase flex items-center gap-1" onclick="toggle360Badge()">
+<span class="material-symbols-outlined text-base">360</span>
+                3D View
+              </button>
+</div>
+<!-- Primary Large Hero Photo -->
+<div class="relative w-full h-full p-8 flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-105 cursor-crosshair" id="mainImageWrapper">
+<img class="w-full h-full object-contain filter drop-shadow-[0_25px_35px_rgba(0,0,0,0.85)]" data-alt="Dynamic floating cinematic studio shot of the Aura 01 Kinetic modern streetwear sneakers. Vibrant cyber-electric colorway with electric cobalt blue panels, radiant hot pink accents, neon orange geometric heel overlays, and pristine white breathable mesh. Soft volumetric studio mist, clean glossy metallic base reflection, high-end commercial athletic footwear aesthetic." id="primaryDisplayImg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh-PVI-axUpQYuJ_Y_snl_oRLOEE2BLi64Vgi73E6z4DEl7tadtTUev7GSyrFVQlkaAQg3Y4OHXVD7ClLQNAdCGi29exB7GzLHD9qQ3V3gELws9MvuH52KRGlPBLKhKT5xLvsB3KFs-F2OfsxfvWFPjz8vpRs_nid5jWv5Jfi7P2ui665GLS76YxTzCJWQrmJgpBzjObbHUWr2fkAdSkt7Cv67RJuiLS1ATSNjb11g"/>
+</div>
+<!-- Floating Spec Badge Bottom Left -->
+<div class="absolute bottom-4 left-4 z-20 flex items-center gap-3 bg-surface-container-lowest/90 backdrop-blur-md px-3.5 py-2 rounded">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></div>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Dual Air-Pod Capsule</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm text-xs">88% Energy Return Rate</span>
+</div>
+</div>
+<!-- Visual indicator for image sequence -->
+<div class="absolute bottom-4 right-4 z-20 text-on-surface-variant font-label-sm text-label-sm bg-surface-container-lowest/70 px-2 py-1 rounded">
+<span id="currentSlideIdx">01</span> / 04
+            </div>
+</div>
+<!-- Thumbnail Gallery Navigation -->
+<div class="grid grid-cols-4 gap-3 sm:gap-4">
+<button class="thumbnail-btn active relative aspect-video sm:aspect-square rounded bg-surface-container-low p-2 overflow-hidden bg-primary-container/20 transition-all text-left" onclick="selectAngle(0, this)">
+<img class="w-full h-full object-cover rounded" data-alt="Extreme close up macro photograph of the breathable engineered AeroBreath multi-layer white sports mesh upper on the Aura 01 sneaker, showing microscopic ventilation perforations, tactile micro-textures, and high-tension neon cross-stitching." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBscRr2fMOoiXxIvPutREnKoDU5I_5Lu9S4qV1yeMMyIUGnWHNHkMZpQVmYcw9VN_fQfEaC-J-G1-DQgdILiyWEWaQLNx9kvB0Lw6UsotuYgOyCtiiSpQIvZvtsowZ0MCAZvfLnE84e2sncnoDaufICcwZ_2Mx8mhI7pMadGPP5VYJ4nEmQZDeyEe3KUVfJbHN0DtdUdap5fLcHNxXg-ThllsdloR1ALSgL28vgLJRP"/>
+<span class="absolute bottom-1 left-2 font-label-sm text-[10px] text-on-surface uppercase tracking-wider bg-surface-container-lowest/90 px-1 rounded">Side</span>
+</button>
+<button class="thumbnail-btn relative aspect-video sm:aspect-square rounded bg-surface-container-low p-2 overflow-hidden hover:bg-surface-container transition-all text-left" onclick="selectAngle(1, this)">
+<img class="w-full h-full object-cover rounded" data-alt="Top down ergonomic perspective of the Shoees Aura 01 footwear, showcasing the asymmetrical lacing cage, padded tongue with branded cybernetic logo tab, and custom contoured footbed liner with printed biomechanical arch graphics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtjPPt6BAEndtv8LIVeMAOnQtlHXlnw4eETg4E0V7gdhe7WbAE-zB5G1x0Ps91bRkxxlc2mIikTsbw7Zf_xOreKLUlErSmET7iX5M6ONetezRL2jBfpXHP5Lp35wXUL6m_CJKqe5cGzwrrssSmZ1TYLhnzcJKBbNcAOCWxmeIrUEyBuZTBq3sc36sZ1Wi7ennSO7RL-URGMOiBpJLSuq4yHevMX6i8tfZ2NBGDtQAU"/>
+<span class="absolute bottom-1 left-2 font-label-sm text-[10px] text-on-surface uppercase tracking-wider bg-surface-container-lowest/90 px-1 rounded">Top-Down</span>
+</button>
+<button class="thumbnail-btn relative aspect-video sm:aspect-square rounded bg-surface-container-low p-2 overflow-hidden hover:bg-surface-container transition-all text-left" onclick="selectAngle(2, this)">
+<img class="w-full h-full object-cover rounded" data-alt="Dramatic underside view of the Aura 01 Kinetic vulcanized outsole, detailing multi-directional herringbone traction siping, visible transparent cyan air cushions, flex grooves, and high-abrasion carbon rubber zones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpZN8zaYIrQQnLXVk9rk3VwBraQGOlOJXICY7k9SFxfslzgGYKuAWlJKj46Am1UgqNwRiyLV4tubDTFVX-_YKaQwNucK4ZczvsObcE0zmysibLIDbEvZvz6nUuBpONaA0oIMNWX_qR5HaU0kpDqtD-EGmfh7Hog5yyJlO_hoesqBcFBfK9rt7h0NEa9AHc7pHZgAtheS69EF6ZufEHPGlXFSVt41fM8ewzSK7Fko87"/>
+<span class="absolute bottom-1 left-2 font-label-sm text-[10px] text-on-surface uppercase tracking-wider bg-surface-container-lowest/90 px-1 rounded">Outsole</span>
+</button>
+<button class="thumbnail-btn relative aspect-video sm:aspect-square rounded bg-surface-container-low p-2 overflow-hidden hover:bg-surface-container transition-all text-left" onclick="selectAngle(3, this)">
+<img class="w-full h-full object-cover rounded" data-alt="Moody candid urban streetwear on-feet photograph in a Jakarta neon-lit rain-slicked alleyway. Model wearing relaxed oversized cargo pants paired with the striking Aura 01 Cyber Neon sneakers reflecting city puddle lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqTXp4fGMB-Lf-Z_bapcs92S6n-oR9kO59X212YBhvPjkbLvAACixEiDj90-3pYMH8FoLJ2domgVNn2Q_cAC86d5r4GCEmtemXb_Wdt1GDysVs2z9JW7AtlTgms8Uy28VzRDL-caUdHjjPL166xJaMsoIynKtoad3ebgZO3SG8VVD-Clisrsj-Og2lCChp__uO-Wje8DE7B07zPPijZmEGfm6oodfOM6Y3qOjv__Pi"/>
+<span class="absolute bottom-1 left-2 font-label-sm text-[10px] text-on-surface uppercase tracking-wider bg-surface-container-lowest/90 px-1 rounded">On-Feet</span>
+</button>
+</div>
+<!-- Quick Craftsmanship Teaser Bar -->
+<div class="grid grid-cols-3 gap-3 p-4 rounded bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-lg">shield</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-md text-label-md font-bold">14 Hari Garansi</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm text-xs">Tukar ukuran bebas repot</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-md text-label-md font-bold">Gratis Ongkir</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm text-xs">Wilayah Jawa &amp; Bali</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-lg">workspace_premium</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-md text-label-md font-bold">100% Asli</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm text-xs">Artisan Bandung crafted</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Technical Product Configuration & Buying Panel (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Category & Star Reviews -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-tertiary font-label-sm text-label-sm uppercase tracking-widest font-bold">
+                Kategori // Kinetic Urban Streetwear
+              </span>
+<span class="text-secondary font-label-sm text-label-sm tracking-wider uppercase font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+                Sisa 19 Pasang Hari Ini
+              </span>
+</div>
+<!-- Product Title -->
+<h1 class="text-on-surface font-headline-lg text-headline-lg tracking-tight">
+              Shoees Aura 01 Kinetic
+            </h1>
+<p class="text-on-surface-variant font-body-md text-body-md">
+              Siluet revolusioner karya perajin lokal Cibaduyut bersenyawa dengan bantalan biometrik modern. Dirancang untuk mobilitas tinggi aspal metropolitan.
+            </p>
+<div class="flex items-center gap-3 mt-1">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="text-on-surface font-label-md text-label-md font-bold">4.9 / 5.0</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm">·</span>
+<a class="text-on-surface-variant hover:text-tertiary text-body-sm font-body-sm underline decoration-outline-variant underline-offset-4" href="#ulasan">
+                3.248 Ulasan Terverifikasi
+              </a>
+</div>
+</div>
+<!-- Price Engine Module -->
+<div class="p-4 rounded-lg bg-surface-container-low flex flex-col gap-2 shadow-inner">
+<div class="flex items-baseline gap-3">
+<span class="text-on-surface font-display text-[32px] font-extrabold tracking-tight">
+                Rp 649.000
+              </span>
+<span class="text-outline font-label-lg text-label-lg line-through">
+                Rp 849.000
+              </span>
+<span class="px-2.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase font-bold tracking-wider">
+                HEMAT 24% (LAUNCH PROMO)
+              </span>
+</div>
+<p class="text-on-surface-variant text-body-sm font-body-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-tertiary">payments</span>
+              Bisa cicilan 0% mulai <strong class="text-on-surface">Rp 216.333/bln</strong> via SpayLater / GoPay / Akulaku.
+            </p>
+</div>
+<!-- Interactive Colorway Switcher -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="text-on-surface font-label-md text-label-md uppercase tracking-wider font-bold">
+                Pilihan Varian Warna: <span class="text-tertiary font-semibold" id="activeColorName">Cyber Neon White</span>
+</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">3 Varian Tersedia</span>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<!-- Colorway 1: Cyber Neon (Active) -->
+<button class="color-btn active flex items-center gap-3 p-2.5 rounded bg-surface-container-low hover:bg-surface-container transition-all text-left" onclick="selectColorway('Cyber Neon White', this)">
+<span class="w-7 h-7 rounded-full bg-gradient-to-tr from-sky-400 via-pink-500 to-amber-300 shadow"></span>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-sm text-label-sm font-bold leading-tight">Cyber Neon</span>
+<span class="text-on-surface-variant text-[11px] leading-tight">White / Multi</span>
+</div>
+</button>
+<!-- Colorway 2: Stealth Obsidian -->
+<button class="color-btn flex items-center gap-3 p-2.5 rounded bg-surface-container-low hover:bg-surface-container transition-all text-left" onclick="selectColorway('Stealth Obsidian Black', this)">
+<span class="w-7 h-7 rounded-full bg-gradient-to-tr from-neutral-900 via-slate-800 to-cyan-950 shadow"></span>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-sm text-label-sm font-bold leading-tight">Stealth Black</span>
+<span class="text-on-surface-variant text-[11px] leading-tight">Matte Jet</span>
+</div>
+</button>
+<!-- Colorway 3: Heritage Raw Cream -->
+<button class="color-btn flex items-center gap-3 p-2.5 rounded bg-surface-container-low hover:bg-surface-container transition-all text-left" onclick="selectColorway('Raw Heritage Cream / Earth', this)">
+<span class="w-7 h-7 rounded-full bg-gradient-to-tr from-amber-100 via-stone-300 to-amber-800 shadow"></span>
+<div class="flex flex-col">
+<span class="text-on-surface font-label-sm text-label-sm font-bold leading-tight">Raw Heritage</span>
+<span class="text-on-surface-variant text-[11px] leading-tight">Cream / Mocha</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Size Selector Grid with Realtime Stock Tracking -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-label-md text-label-md uppercase tracking-wider font-bold">
+                  Ukuran Sepatu (EUR):
+                </span>
+<span class="text-tertiary text-body-sm font-body-sm text-xs font-semibold">True to Size (Standar Indo)</span>
+</div>
+<!-- Popover Size Chart Trigger -->
+<button class="text-secondary hover:underline font-label-sm text-label-sm flex items-center gap-1 uppercase tracking-wider" onclick="toggleSizeModal(true)">
+<span class="material-symbols-outlined text-sm">straighten</span>
+                Panduan Ukuran
+              </button>
+</div>
+<!-- Size Buttons -->
+<div class="grid grid-cols-7 gap-2" id="sizeSelectorWrapper">
+<button class="size-btn py-3 rounded bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container font-bold transition-all flex flex-col items-center justify-center" onclick="selectSize(39, 12, this)">
+<span>39</span>
+<span class="text-[9px] text-outline font-normal">24.5 cm</span>
+</button>
+<button class="size-btn py-3 rounded bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container font-bold transition-all flex flex-col items-center justify-center" onclick="selectSize(40, 8, this)">
+<span>40</span>
+<span class="text-[9px] text-outline font-normal">25.0 cm</span>
+</button>
+<button class="size-btn py-3 rounded bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container font-bold transition-all flex flex-col items-center justify-center" onclick="selectSize(41, 6, this)">
+<span>41</span>
+<span class="text-[9px] text-outline font-normal">26.0 cm</span>
+</button>
+<button class="size-btn active py-3 rounded bg-primary-container text-on-primary-container font-label-md text-label-md font-bold transition-all flex flex-col items-center justify-center shadow-lg" onclick="selectSize(42, 4, this)">
+<span>42</span>
+<span class="text-[9px] text-on-primary-container font-normal">26.5 cm</span>
+</button>
+<button class="size-btn py-3 rounded bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container font-bold transition-all flex flex-col items-center justify-center" onclick="selectSize(43, 9, this)">
+<span>43</span>
+<span class="text-[9px] text-outline font-normal">27.5 cm</span>
+</button>
+<button class="size-btn py-3 rounded bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container font-bold transition-all flex flex-col items-center justify-center" onclick="selectSize(44, 2, this)">
+<span>44</span>
+<span class="text-[9px] text-outline font-normal">28.0 cm</span>
+</button>
+<button class="size-btn opacity-40 cursor-not-allowed py-3 rounded bg-surface-container-lowest text-outline font-label-md text-label-md flex flex-col items-center justify-center" disabled="" onclick="selectSize(45, 0, this)">
+<span>45</span>
+<span class="text-[9px] text-error font-semibold">Habis</span>
+</button>
+</div>
+<!-- Real-time Stock Pill for Selected Size -->
+<div class="flex items-center gap-2 p-2.5 rounded bg-surface-container-low" id="stockNotice">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<p class="text-on-surface font-body-sm text-body-sm">
+                Stok terpilih: <strong class="text-secondary" id="stockNoticeText">Tersisa 4 pasang untuk ukuran 42</strong>. Segera amankan pesanan Anda!
+              </p>
+</div>
+</div>
+<!-- Quantity Counter + Primary Conversion CTA Button Group -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+<!-- Quantity Box -->
+<div class="flex items-center justify-between rounded bg-surface-container-low p-1 w-full sm:w-36">
+<button class="w-10 h-10 rounded flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors" onclick="adjustQuantity(-1)">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="text-on-surface font-label-lg text-label-lg font-bold" id="qtyCounter">1</span>
+<button class="w-10 h-10 rounded flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors" onclick="adjustQuantity(1)">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<!-- Primary Instant Checkout Button -->
+<button class="flex-1 py-3.5 px-6 rounded bg-secondary-container hover:opacity-95 text-on-secondary-container font-label-lg text-label-lg uppercase tracking-wider font-extrabold flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 shadow-[0_4px_25px_rgba(224,4,96,0.4)]" onclick="handleInstantBuy()">
+<span class="material-symbols-outlined text-xl">bolt</span>
+              Beli Sekarang — Rp 649.000
+            </button>
+</div>
+<!-- Secondary CTA: Add to Bag & Store Locator -->
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-4 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-all" id="addToCartBtn" onclick="handleAddToCart()">
+<span class="material-symbols-outlined text-lg text-tertiary">shopping_bag</span>
+              Tambah ke Tas (+)
+            </button>
+<button class="py-3 px-4 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-all" onclick="handleStoreConsult()">
+<span class="material-symbols-outlined text-lg text-secondary">chat</span>
+              Tanya CS Store (WA)
+            </button>
+</div>
+<!-- Buyer Protection Mini-List -->
+<div class="p-4 rounded-lg bg-surface-container-lowest flex flex-col gap-2.5">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-tertiary">local_shipping</span>
+<span>Pengiriman tercepat order sebelum 15:00 WIB dikirim hari yang sama.</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-secondary">assignment_return</span>
+<span>Salah ukuran? Klaim penukaran mandiri via WhatsApp dalam 14 hari tanpa biaya admin.</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-primary">verified_user</span>
+<span>Dilengkapi kartu keaslian bernomor seri unik NFT / QR Authentication.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Specs, Anatomy & Community Deep-Dive Tabs Section -->
+<section class="w-full py-12 bg-surface-container-lowest">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<!-- Interactive Tab Header Navigation -->
+<div class="flex items-center gap-2 overflow-x-auto pb-4 mb-8">
+<button class="tab-button active px-5 py-2.5 rounded font-label-md text-label-md uppercase tracking-wider bg-primary-container text-on-primary-container font-bold flex items-center gap-2 whitespace-nowrap transition-all" onclick="switchTab('anatomy', this)">
+<span class="material-symbols-outlined text-base">architecture</span>
+          1. Material &amp; Anatomi Biomekanik
+        </button>
+<button class="tab-button px-5 py-2.5 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-on-surface font-bold flex items-center gap-2 whitespace-nowrap transition-all" onclick="switchTab('care', this)">
+<span class="material-symbols-outlined text-base">cleaning_services</span>
+          2. Panduan Perawatan &amp; Care Kit
+        </button>
+<button class="tab-button px-5 py-2.5 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-on-surface font-bold flex items-center gap-2 whitespace-nowrap transition-all" onclick="switchTab('reviews', this)">
+<span class="material-symbols-outlined text-base">forum</span>
+          3. Ulasan Pembeli &amp; Foto Komunitas (3.2k)
+        </button>
+</div>
+<!-- Tab Content 1: Anatomy & Engineering (Default Active) -->
+<div class="tab-pane block" id="tab-anatomy">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div>
+<span class="text-tertiary font-label-sm text-label-sm uppercase tracking-widest font-bold">Riset Inovasi Lokal</span>
+<h2 class="text-on-surface font-headline-md text-headline-md tracking-tight mt-1">
+                Keseimbangan Sempurna Agilitas dan Ketahanan.
+              </h2>
+<p class="text-on-surface-variant font-body-md text-body-md mt-2">
+                Aura 01 menggabungkan tradisi ketelitian jahit tangan sepatu asal Cibaduyut dengan formulasi sol polimer ganda untuk mengatasi medan keras jalanan kota tropis.
+              </p>
+</div>
+<!-- Spec Features Stack -->
+<div class="flex flex-col gap-4">
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined">air</span>
+</div>
+<div>
+<h4 class="text-on-surface font-label-md text-label-md font-bold">AeroBreath Micro-Mesh™</h4>
+<p class="text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+                    Anyaman benang nilon berlapis multi-density yang mengalirkan sirkulasi udara maksimal tanpa mengorbankan perlindungan dari percikan air.
+                  </p>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined">bubble_chart</span>
+</div>
+<div>
+<h4 class="text-on-surface font-label-md text-label-md font-bold">Cloud-Foam™ Dual Capsule Midsole</h4>
+<p class="text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+                    Struktur bantalan bertekanan ganda pada tumit dan telapak depan menyerap benturan hentakan tumit saat berjalan 15.000 langkah sehari.
+                  </p>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">layers</span>
+</div>
+<div>
+<h4 class="text-on-surface font-label-md text-label-md font-bold">TractionMax Vulcanized Grip</h4>
+<p class="text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+                    Formula kompon karet alam lokal dengan alur multi-sudut, anti-selip pada aspal basah, trotoar granit licin, dan lantai keramik mall.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Diagram Graphic -->
+<div class="lg:col-span-7 relative rounded-xl bg-surface-container-low p-6 lg:p-8 overflow-hidden shadow-2xl">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-on-surface font-label-sm text-label-sm uppercase tracking-wider text-outline">
+                Skematik Biomekanik // Potongan Melintang
+              </span>
+<span class="text-tertiary font-label-sm text-label-sm uppercase font-mono">SPEC: ID-AU01-2025</span>
+</div>
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest flex items-center justify-center">
+<img class="w-full h-full object-cover opacity-90" data-alt="Technical blueprint schematic exploded view rendering of sneaker engineering components, showing separate layers of foam insole, carbon arch plate, nitrogen-infused midsole bubble, and vulcanized rubber outer tread with crisp cyan annotations on dark grid background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN-qgj8DmeMxdRmuFPlvrOYKRVgryyY6uClwOR23shpAV6BDlcrCPCpF_8ABa4_Jl7lilsAKHNAb9e6wDEUHaq3xMpyaKGUpizDskNPMMhExSlZGU3jS_I7tObFkFoKr7rR5dsyYjHhO9NpkppnbaVV-c8GrwWS2jsZmXaalup8EgJAjVJ0o6iGFDc8CbE5RYo8qp5fW2IQWtnKQ-qJNfr0cQwJI2kdJGEMy-i4IT-"/>
+</div>
+<!-- Inline SVG Performance Radar Chart -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6">
+<div class="p-3 rounded bg-surface-container-lowest text-center">
+<span class="text-xs text-on-surface-variant font-label-sm">Bobot Sepatu</span>
+<p class="text-on-surface font-headline-sm text-headline-sm font-bold mt-1">310 gr</p>
+<span class="text-[10px] text-tertiary">Ringan Agresif</span>
+</div>
+<div class="p-3 rounded bg-surface-container-lowest text-center">
+<span class="text-xs text-on-surface-variant font-label-sm">Heel-to-Toe Drop</span>
+<p class="text-on-surface font-headline-sm text-headline-sm font-bold mt-1">9 mm</p>
+<span class="text-[10px] text-secondary">Postur Natural</span>
+</div>
+<div class="p-3 rounded bg-surface-container-lowest text-center">
+<span class="text-xs text-on-surface-variant font-label-sm">Resistansi Aus</span>
+<p class="text-on-surface font-headline-sm text-headline-sm font-bold mt-1">A+ Class</p>
+<span class="text-[10px] text-primary">Lab Standard</span>
+</div>
+<div class="p-3 rounded bg-surface-container-lowest text-center">
+<span class="text-xs text-on-surface-variant font-label-sm">Breathability</span>
+<p class="text-on-surface font-headline-sm text-headline-sm font-bold mt-1">94%</p>
+<span class="text-[10px] text-tertiary">Air Flow Index</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content 2: Care Guide -->
+<div class="tab-pane hidden" id="tab-care">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-lg bg-surface-container-low flex flex-col gap-4">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">water_drop</span>
+</div>
+<h3 class="text-on-surface font-headline-sm text-headline-sm">Pembersihan Harian</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">
+              Gunakan sikat berbulu lembut dan cairan pembersih busa (Shoees Daily Foam Cleanser). Hindari merendam sepatu di dalam air mendalam agar lem vulkanisir tidak rapuh.
+            </p>
+<span class="text-tertiary font-label-sm text-label-sm uppercase font-bold tracking-wider mt-auto">Langkah 01 // Gentle Wash</span>
+</div>
+<div class="p-6 rounded-lg bg-surface-container-low flex flex-col gap-4">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">wb_sunny</span>
+</div>
+<h3 class="text-on-surface font-headline-sm text-headline-sm">Pengeringan Alami</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">
+              Keringkan sepatu di area teduh dengan aliran udara lancar (angin-anginkan). Jangan dijemur langsung di bawah terik matahari terik atau menggunakan mesin pengering pakaian.
+            </p>
+<span class="text-secondary font-label-sm text-label-sm uppercase font-bold tracking-wider mt-auto">Langkah 02 // Shade Dry</span>
+</div>
+<div class="p-6 rounded-lg bg-surface-container-low flex flex-col gap-4">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">sanitizer</span>
+</div>
+<h3 class="text-on-surface font-headline-sm text-headline-sm">Perlindungan Water Repellent</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">
+              Semprotkan pelindung anti-air nanotech tiap 3 minggu sekali untuk menjaga lapisan mesh terhindar dari noda kopi, minyak jalanan, dan lumpur pekat.
+            </p>
+<span class="text-primary font-label-sm text-label-sm uppercase font-bold tracking-wider mt-auto">Langkah 03 // Nano Shield</span>
+</div>
+</div>
+<!-- Care Kit Promotion Banner -->
+<div class="mt-8 p-6 rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded bg-surface-container-highest flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-3xl">redeem</span>
+</div>
+<div>
+<h4 class="text-on-surface font-headline-sm text-headline-sm">Tambahkan Paket Perawatan Shoees Care Kit</h4>
+<p class="text-on-surface-variant font-body-sm text-body-sm">
+                Lengkap dengan Horsehair Brush, Organic Foam Cleanser 150ml &amp; Microfiber Cloth khusus sepatu sneakers.
+              </p>
+</div>
+</div>
+<button class="px-6 py-3 rounded bg-surface-container-highest hover:bg-surface-bright text-tertiary font-label-md text-label-md uppercase font-bold tracking-wider whitespace-nowrap transition-colors">
+            + Tambah Paket (+Rp 79.000)
+          </button>
+</div>
+</div>
+<!-- Tab Content 3: Reviews & Community Media Showcase -->
+<div class="tab-pane hidden" id="tab-reviews">
+<div class="flex flex-col gap-8">
+<!-- Rating Breakdown Header -->
+<div class="p-6 rounded-xl bg-surface-container-low grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+<div class="md:col-span-4 flex flex-col items-center justify-center text-center p-4">
+<span class="text-on-surface font-display text-5xl font-extrabold">4.9</span>
+<div class="flex items-center text-secondary my-2">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Berdasarkan 3.248 testimoni asli</span>
+</div>
+<!-- Inline Rating Bars -->
+<div class="md:col-span-5 flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="text-xs text-on-surface-variant w-12 font-mono">5 Bintang</span>
+<div class="flex-1 h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary rounded" style="width: 92%;"></div>
+</div>
+<span class="text-xs text-on-surface-variant w-8 font-mono text-right">92%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs text-on-surface-variant w-12 font-mono">4 Bintang</span>
+<div class="flex-1 h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-tertiary rounded" style="width: 6%;"></div>
+</div>
+<span class="text-xs text-on-surface-variant w-8 font-mono text-right">6%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs text-on-surface-variant w-12 font-mono">3 Bintang</span>
+<div class="flex-1 h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-outline-variant rounded" style="width: 1%;"></div>
+</div>
+<span class="text-xs text-on-surface-variant w-8 font-mono text-right">1%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs text-on-surface-variant w-12 font-mono">2 Bintang</span>
+<div class="flex-1 h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-outline-variant rounded" style="width: 0.5%;"></div>
+</div>
+<span class="text-xs text-on-surface-variant w-8 font-mono text-right">0.5%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs text-on-surface-variant w-12 font-mono">1 Bintang</span>
+<div class="flex-1 h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-outline-variant rounded" style="width: 0.5%;"></div>
+</div>
+<span class="text-xs text-on-surface-variant w-8 font-mono text-right">0.5%</span>
+</div>
+</div>
+<div class="md:col-span-3 flex flex-col items-center justify-center p-4">
+<button class="w-full py-3 px-4 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase font-bold tracking-wider hover:opacity-95 transition-opacity">
+                Tulis Ulasan Anda
+              </button>
+</div>
+</div>
+<!-- Community Real Photos Stream -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h3 class="text-on-surface font-headline-sm text-headline-sm">Foto dari Komunitas (#ShoeesAuraMovement)</h3>
+<span class="text-tertiary font-label-sm text-label-sm">480+ Foto Diunggah</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3">
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Top down selfie of feet wearing Aura 01 sneakers standing on modern skateboard grip tape in a skate park." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoAE4e2o5cSiOoeGDHd8p9duAYsmIe992tJsgnn3sRZ8OpSx6MveJOkRpRiHlZvXkAM849lPW04S9A4SwEJCCPhYSS616AJZ9ShbY8u6KKbeULsIWXJ8kaEx7-rz_CLRzlTb1MOoGQ0SfBw155BHGClbSC8bR1YTgJe0hQSDNJzYu5V6SzBofnSWVx45H3kDcfldXTEBWh1_udSCQK1o2CSH9Ekr0IZ_kmo2Yo_Xu9"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@dimas.skate</span>
+</div>
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Urban commuter taking escalator photo wearing Aura 01 sneakers with black track pants, dynamic perspective." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJHlGDLRu4sz2zeYFYu5SSey61_XgBRmuj4cv30rt4Idol32f06eHCPxHcjCQdqFqBSC3QejCCAqbvglQvyKn5AB3kk2B_x1OWeZNs7SSwt4zkt0SwSOBZ8t9R5dSS6ql9hKjAq6eZmHNr8RHS-6FJEHA7ZVVfiGgPzwQOw9A4O57iSx4dRoJ--zqQOscgmF-Ve1TCraK-DI2lpYdXjpsBjkAHXr41wAeIOqJQzJ9X"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@reza_mrt</span>
+</div>
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Sneaker placed on a minimalist industrial cafe concrete table next to an iced latte, daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzI2E5ocF7RqqBnG_rHF16fDPUEbDtkIub83VKUMOkJozmGCQPTSHxBLhT-KzIjCKJ_XcuE_tpmXb2pGsimCiYh36YeqVorMbPuHFM9-vhueDyhN-36W8HQhpCC-4eGKXmq0_MSes-9TRsKn-ocQniJk3YVUK56zn3fl1jWtSAywxD5imfRUG3KF222VNx_lmiNc-CEdnuCKJPCevjLHXBCXdinCAudh_BdOkyWWF5"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@coffee_kicks</span>
+</div>
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Indonesian creative agency employee sitting at desktop, wearing crisp Aura 01 sneakers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhSWqY0L6StAEl6PZ9j08PQfihNROowlhs1EN30ejArOlqmXo_qMwvdZuDb9ddiwm7Kp6OCqqqxa4GDqiMXb-wTuXM2tPnL1x7FNUyNc1jdS6Pj6WERAecRxxUIdw3qATVQBLSSFk1GcupNvO-1FpzVzlOaZKc8m29v-zYvv0H-_EggWF3pB1RWlncpS5vyNHPkXzMEy8Nt714CC0nlIsRguuAj3h4Gn4Pk07zoN-V"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@adit_studio</span>
+</div>
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Close up unboxing on bed sheets showing the original black Shoees branded shoebox and colorful replacement laces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6uxw8a6TnmTcIn0HUAhWlhHaNQbStp4k_9f9b9y1lWG9MIOd6ajTZtL4pCoY_j66vkuyrnuEXJeZqVC0vG488qCj-BhxxAtMOxZUmrQqamnqB9dmrK8HjsCJo-35QXWcA4AhJoQPoI3yZzAXkSHRAP20RR-b21bH9MgYvuTxMjV7REB_C3ylx2myn6f3fHnkrl2IAbg2bFSFGhXRB6LfL4OihaXUji6r2lXZlxCdA"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@unboxing_id</span>
+</div>
+<div class="aspect-square rounded overflow-hidden bg-surface-container group relative">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Community customer review photo: Night shot under blue neon store sign, sneakers glowing under ultraviolet street lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuwQEqNRxbmtMt7LyeXwvx6L9xJbsuk8OftqVO7CuVAQ8cnNkelxxZfC5-iXfYrkGvsmHc-z-7zT5mnaEjA0ZvwTikkh5WCG4HkRQaBYcBB87cd6XPWlKydLcIZwG_ybHnPIJT9mLRLZ6fwiSme-Ig6gtmSv7GMiJOml4p0MHQ9CUrXZDs9cti0WEnVVmva5Y-HEG0I7GQCxFzSbu8loT9ZtO7Wj9DB_TZXQU_yox4"/>
+<span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/80 text-[10px] text-on-surface font-mono">@nightwalker</span>
+</div>
+</div>
+</div>
+<!-- Verified Customer Review Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Card 1 -->
+<div class="p-5 rounded-lg bg-surface-container-low flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">
+                    FD
+                  </div>
+<div>
+<h4 class="text-on-surface font-label-md text-label-md font-bold">Fajar Darmawan</h4>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Pembeli Terverifikasi (Ukuran 42)
+                    </span>
+</div>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm font-mono">2 hari lalu</span>
+</div>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface font-body-md text-body-md">
+                "Kualitas craftmanship Cibaduyut beneran naik kelas di seri Aura 01 ini! Jahitan rapi banget, air bubble-nya empuk berasa bouncy waktu dipakai jalan keliling Senopati &amp; SCBD seharian. Sizing beneran true to size. Bangga buatan lokal!"
+              </p>
+</div>
+<!-- Card 2 -->
+<div class="p-5 rounded-lg bg-surface-container-low flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-sm">
+                    AN
+                  </div>
+<div>
+<h4 class="text-on-surface font-label-md text-label-md font-bold">Anindya Putri</h4>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Pembeli Terverifikasi (Ukuran 40)
+                    </span>
+</div>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm font-mono">5 hari lalu</span>
+</div>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface font-body-md text-body-md">
+                "Warna Cyber Neon aslinya jauh lebih cakep daripada foto katalog. Buat cewek yang suka oversized streetwear look, ini sepatu statement yang gampang banget di-match sama celana parachute atau jogger. Pengiriman ke Bandung cuma 1 hari sampai."
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Silhouette Cross-Sell / Ecosystem Recommendation Grid -->
+<section class="w-full py-16 bg-surface">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+<div>
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold">Kurasi Siluet Alternatif</span>
+<h2 class="text-on-surface font-headline-md text-headline-md tracking-tight mt-1">Lengkapi Gaya Streetwear Anda</h2>
+</div>
+<a class="text-tertiary hover:underline font-label-md text-label-md flex items-center gap-1 uppercase tracking-wider font-bold" href="#">
+          Jelajahi Semua Siluet 2025
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Reco Card 1 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-low overflow-hidden hover:shadow-2xl transition-all">
+<div class="relative w-full aspect-square bg-surface-container-lowest p-6 flex items-center justify-center overflow-hidden">
+<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-[10px] uppercase font-bold">Baru</span>
+<img class="w-full h-full object-contain filter drop-shadow group-hover:scale-105 transition-transform duration-300" data-alt="Studio footwear product shot of the Shoees Velocity Neo in stealth black and cyber mint green, athletic low-top sneaker silhouette with futuristic aerodynamic lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpPmYYXuZpfP75_gNeE6c_MacfZkDzoOBHBreVZe6GtsCuPY0eEwelETyKlblm42oXBOMB9sDecBRD6dfHp75fRA5tjs5O2mON19uwNLT1ONEd3lTtZ4v3fH1D7f7Bs2okemOCSEVBVQk_QVUvg9CBbV8pcAqhJcVlbV86W7H52goTRsWGPUFahLUfIEx7TAszUvP_-U8BEl8ltFQ8FuKWlDOHaxZYg-OsyhAdHsJh"/>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<span class="text-outline text-label-sm font-label-sm uppercase">Speed Series</span>
+<h4 class="text-on-surface font-label-lg text-label-lg font-bold group-hover:text-tertiary transition-colors">Velocity Neo Runner</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="text-on-surface font-headline-sm text-headline-sm font-bold">Rp 589.000</span>
+<button class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-on-surface hover:bg-secondary-container hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Reco Card 2 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-low overflow-hidden hover:shadow-2xl transition-all">
+<div class="relative w-full aspect-square bg-surface-container-lowest p-6 flex items-center justify-center overflow-hidden">
+<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[10px] uppercase font-bold">Best Seller</span>
+<img class="w-full h-full object-contain filter drop-shadow group-hover:scale-105 transition-transform duration-300" data-alt="Product studio photograph of Shoees Heritage Vulc 92 in vintage cream canvas with forest green side stripes, classic retro skate sneaker aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFfApdqJKpzJL7NVFPADWTpmOhqDuZPSLF3noLq8Vy8hDGPoaxjjVcgf_FKS6aEweLNCfvZhpGZ6F3VH9AdzO6YC5SjNHEZvVcXoNG-Jk-Ubu9n9Y4U6yG-VHh0SuLhwxHucB9K1V4uoFUtPpbKj1Y5mzOFS6vkz7a7FGrCYvOjtltMfDDF92CHwUbQJJrt8-B73uOVfLPCiXgoqbbtMqorbhjNfQK41NlLgzSr-4P"/>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<span class="text-outline text-label-sm font-label-sm uppercase">Heritage Heritage</span>
+<h4 class="text-on-surface font-label-lg text-label-lg font-bold group-hover:text-tertiary transition-colors">Heritage Vulc 92 Low</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="text-on-surface font-headline-sm text-headline-sm font-bold">Rp 449.000</span>
+<button class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-on-surface hover:bg-secondary-container hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Reco Card 3 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-low overflow-hidden hover:shadow-2xl transition-all">
+<div class="relative w-full aspect-square bg-surface-container-lowest p-6 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain filter drop-shadow group-hover:scale-105 transition-transform duration-300" data-alt="Footwear product photo of Shoees Apex Tactical High in monochrome obsidian black, high-top weatherized street boot sneaker hybrid with Cordura fabric and tactical buckle strap." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASjoIGf05dOp-7aTRgi6CfnbEiI8lg2PxodIrRboumdJKYPs30IZiA36_lBNMrB6QwiMntp9glbkwtiBCj6ysRFAPTJOF5sFijAJs6l-Lg3b-hSJorq50AEtNlajwFcjIcjvVY7Qb_VeZAtKrD1ztlNdI7mRbvZQPikFkogMMeQ6-db5hO_W2TSoKOk31DXpOMZA5ConvkYqB3YTwcjSOfbtyVkJ-etddSOLeZZEit"/>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<span class="text-outline text-label-sm font-label-sm uppercase">Tactical Techwear</span>
+<h4 class="text-on-surface font-label-lg text-label-lg font-bold group-hover:text-tertiary transition-colors">Apex Tactical High-Top</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="text-on-surface font-headline-sm text-headline-sm font-bold">Rp 729.000</span>
+<button class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-on-surface hover:bg-secondary-container hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Reco Card 4 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-low overflow-hidden hover:shadow-2xl transition-all">
+<div class="relative w-full aspect-square bg-surface-container-lowest p-6 flex items-center justify-center overflow-hidden">
+<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-[10px] uppercase font-bold">Limited</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sneaker studio photograph of Shoees Glitch Chunky Mule in off-white minimalist sculpted foam slip-on style, contemporary futuristic architectural slip-on shoe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASqXcCdyyazIRtlO8EU_wF-uWsO1IRlDnT3oy79OiiXkzAv0YIR7V_V4F5XlBn63LyNwAn-CCcRt1yR4w1FoV88SOnfJwEwihj0ClYHi46hWOuzZGi82-xs9XMEKOaANF6U_U1VUX6r4NZOGwSD__JTXr_0MJh7-sHSo9irP_gFjUCNzEBqOKfObNV945r11K-S4cqIbxpGVXbTsIryOarNw7PrfycG1Xjqoh32EWb"/>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<span class="text-outline text-label-sm font-label-sm uppercase">Recovery Slip-on</span>
+<h4 class="text-on-surface font-label-lg text-label-lg font-bold group-hover:text-tertiary transition-colors">Glitch Sculpted Mule</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="text-on-surface font-headline-sm text-headline-sm font-bold">Rp 399.000</span>
+<button class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-on-surface hover:bg-secondary-container hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Size Chart Modal Popover (Hidden by Default) -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" id="sizeChartModal">
+<div class="w-full max-w-lg rounded-xl bg-surface-container-low p-6 flex flex-col gap-5 shadow-2xl relative">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">straighten</span>
+<h3 class="text-on-surface font-headline-sm text-headline-sm">Tabel Panduan Ukuran Sepatu</h3>
+</div>
+<button class="p-1 rounded text-on-surface-variant hover:text-on-surface" onclick="toggleSizeModal(false)">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="text-on-surface-variant font-body-sm text-body-sm">
+        Ukur panjang kaki dari tumit terbelakang hingga ujung jempol kaki terpanjang di atas kertas putih.
+      </p>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container text-tertiary font-label-sm uppercase">
+<th class="p-2.5">EUR</th>
+<th class="p-2.5">Panjang Kaki (CM)</th>
+<th class="p-2.5">US Pria</th>
+<th class="p-2.5">UK</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest text-on-surface font-mono">
+<tr><td class="p-2.5 font-bold">39</td><td class="p-2.5">24.5 cm</td><td class="p-2.5">6.5</td><td class="p-2.5">5.5</td></tr>
+<tr><td class="p-2.5 font-bold">40</td><td class="p-2.5">25.0 cm</td><td class="p-2.5">7.0</td><td class="p-2.5">6.0</td></tr>
+<tr><td class="p-2.5 font-bold">41</td><td class="p-2.5">26.0 cm</td><td class="p-2.5">8.0</td><td class="p-2.5">7.0</td></tr>
+<tr class="bg-primary-container/20 text-tertiary"><td class="p-2.5 font-bold">42 (Rekomendasi)</td><td class="p-2.5">26.5 cm</td><td class="p-2.5">8.5</td><td class="p-2.5">7.5</td></tr>
+<tr><td class="p-2.5 font-bold">43</td><td class="p-2.5">27.5 cm</td><td class="p-2.5">9.5</td><td class="p-2.5">8.5</td></tr>
+<tr><td class="p-2.5 font-bold">44</td><td class="p-2.5">28.0 cm</td><td class="p-2.5">10.0</td><td class="p-2.5">9.0</td></tr>
+<tr><td class="p-2.5 font-bold">45</td><td class="p-2.5">29.0 cm</td><td class="p-2.5">11.0</td><td class="p-2.5">10.0</td></tr>
+</tbody>
+</table>
+</div>
+<div class="p-3 rounded bg-surface-container text-on-surface-variant font-body-sm text-xs">
+<strong class="text-on-surface">Tips Pas Sempurna:</strong> Jika kaki Anda bertipe lebar (wide feet), disarankan naik 1 ukuran (Upsize) untuk kenyamanan maksimal.
+      </div>
+<button class="w-full py-3 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md uppercase font-bold tracking-wider" onclick="toggleSizeModal(false)">
+        Mengerti &amp; Tutup Panduan
+      </button>
+</div>
+</div>
+<!-- Micro-Interactions Client Logic -->
+<script>
+    let currentQuantity = 1;
+    let selectedSize = 42;
+    let isWishlisted = false;
+
+    // Angle images definition with detailed prompts for generator
+    const angleGalleryPrompts = [
+      "Dynamic floating cinematic studio shot of the Aura 01 Kinetic modern streetwear sneakers. Vibrant cyber-electric colorway with electric cobalt blue panels, radiant hot pink accents, neon orange geometric heel overlays, and pristine white breathable mesh. Soft volumetric studio mist, clean glossy metallic base reflection, high-end commercial athletic footwear aesthetic.",
+      "Top down ergonomic perspective of the Shoees Aura 01 footwear, showcasing the asymmetrical lacing cage, padded tongue with branded cybernetic logo tab, and custom contoured footbed liner with printed biomechanical arch graphics.",
+      "Dramatic underside view of the Aura 01 Kinetic vulcanized outsole, detailing multi-directional herringbone traction siping, visible transparent cyan air cushions, flex grooves, and high-abrasion carbon rubber zones.",
+      "Moody candid urban streetwear on-feet photograph in a Jakarta neon-lit rain-slicked alleyway. Model wearing relaxed oversized cargo pants paired with the striking Aura 01 Cyber Neon sneakers reflecting city puddle lights."
+    ];
+
+    function selectAngle(index, btnElement) {
+      const displayImg = document.getElementById('primaryDisplayImg');
+      const counterSpan = document.getElementById('currentSlideIdx');
+      
+      // Update displayed photo prompt & slide counter
+      displayImg.setAttribute('data-alt', angleGalleryPrompts[index]);
+      displayImg.src = "placeholder";
+      counterSpan.textContent = "0" + (index + 1);
+
+      // Refresh thumbnail active styles
+      document.querySelectorAll('.thumbnail-btn').forEach(btn => {
+        btn.classList.remove('bg-primary-container/20');
+        btn.classList.add('bg-surface-container-low');
+      });
+      btnElement.classList.add('bg-primary-container/20');
+      btnElement.classList.remove('bg-surface-container-low');
+    }
+
+    function selectColorway(name, btnElement) {
+      document.getElementById('activeColorName').textContent = name;
+      document.querySelectorAll('.color-btn').forEach(btn => {
+        btn.classList.remove('ring-2', 'ring-tertiary', 'bg-surface-container');
+        btn.classList.add('bg-surface-container-low');
+      });
+      btnElement.classList.add('ring-2', 'ring-tertiary', 'bg-surface-container');
+      btnElement.classList.remove('bg-surface-container-low');
+    }
+
+    function selectSize(size, stock, btnElement) {
+      if (stock === 0) return;
+      selectedSize = size;
+      
+      // Update UI buttons
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        if (!btn.disabled) {
+          btn.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-lg');
+          btn.classList.add('bg-surface-container-low', 'text-on-surface');
+        }
+      });
+      btnElement.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-lg');
+      btnElement.classList.remove('bg-surface-container-low', 'text-on-surface');
+
+      // Update real-time text notice
+      const noticeText = document.getElementById('stockNoticeText');
+      if (stock <= 5) {
+        noticeText.textContent = `Tersisa ${stock} pasang untuk ukuran ${size}! Hampir habis.`;
+      } else {
+        noticeText.textContent = `Ukuran ${size} tersedia (${stock} pasang siap kirim hari ini).`;
+      }
+    }
+
+    function adjustQuantity(delta) {
+      currentQuantity = Math.max(1, Math.min(10, currentQuantity + delta));
+      document.getElementById('qtyCounter').textContent = currentQuantity;
+    }
+
+    function toggleWishlist() {
+      isWishlisted = !isWishlisted;
+      const icon = document.getElementById('wishlistIcon');
+      if (isWishlisted) {
+        icon.textContent = 'favorite';
+        icon.classList.add('text-secondary');
+        icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        icon.textContent = 'favorite_border';
+        icon.classList.remove('text-secondary');
+        icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    }
+
+    function toggleSizeModal(show) {
+      const modal = document.getElementById('sizeChartModal');
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function switchTab(tabId, btnElement) {
+      // Hide all panes
+      document.querySelectorAll('.tab-pane').forEach(pane => {
+        pane.classList.add('hidden');
+        pane.classList.remove('block');
+      });
+      // Deactivate all buttons
+      document.querySelectorAll('.tab-button').forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+        btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+
+      // Activate current
+      document.getElementById('tab-' + tabId).classList.remove('hidden');
+      document.getElementById('tab-' + tabId).classList.add('block');
+      btnElement.classList.add('bg-primary-container', 'text-on-primary-container');
+      btnElement.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    }
+
+    function handleAddToCart() {
+      const btn = document.getElementById('addToCartBtn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined text-lg animate-spin">refresh</span> Menambahkan...`;
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-lg text-tertiary">check_circle</span> Berhasil Masuk Tas!`;
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+        }, 2200);
+      }, 700);
+    }
+
+    function handleInstantBuy() {
+      alert(`Melanjutkan checkout untuk Shoees Aura 01 (Ukuran ${selectedSize}, Jumlah: ${currentQuantity} pasang) - Total Rp ${(649000 * currentQuantity).toLocaleString('id-ID')}`);
+    }
+
+    function handleStoreConsult() {
+      window.open('https://wa.me/6281234567890?text=Halo%20Shoees%20Atelier,%20saya%20tertarik%20konsultasi%20ukuran%20Aura%2001%20Kinetic', '_blank');
+    }
+
+    function zoomImage() {
+      const wrap = document.getElementById('mainImageWrapper');
+      wrap.classList.toggle('scale-125');
+    }
+
+    function toggle360Badge() {
+      alert("Mode 3D Interaktif WebGL sedang memuat rendering sudut 360 derajat...");
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-white/[0.08]"><div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin pt-16 pb-12"><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12"><div class="md:col-span-5 flex flex-col items-start"><div class="flex items-center text-white mb-3 select-none"><span class="font-display text-2xl font-bold tracking-tight text-white">Shoees</span><span class="font-display text-2xl text-secondary font-bold leading-none ml-0.5">.</span></div><p class="font-body-md text-xs sm:text-sm text-slate-400 max-w-sm mb-6 leading-relaxed">Authentic Indonesian handcrafted &amp; engineered sneakers. Fusing urban streetwear agility, ergonomic craftsmanship, and contemporary movement.</p><div class="flex items-center gap-2.5"><a class="w-9 h-9 rounded-full bg-surface-container-high border border-white/10 flex items-center justify-center text-slate-300 hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#"><span class="material-symbols-outlined text-[17px]">photo_camera</span></a><a class="w-9 h-9 rounded-full bg-surface-container-high border border-white/10 flex items-center justify-center text-slate-300 hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#"><span class="material-symbols-outlined text-[17px]">music_note</span></a><a class="w-9 h-9 rounded-full bg-surface-container-high border border-white/10 flex items-center justify-center text-slate-300 hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#"><span class="material-symbols-outlined text-[17px]">smart_display</span></a><a class="w-9 h-9 rounded-full bg-surface-container-high border border-white/10 flex items-center justify-center text-slate-300 hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#"><span class="material-symbols-outlined text-[17px]">chat</span></a></div></div><div class="md:col-span-3 flex flex-col gap-2"><span class="text-xs uppercase text-slate-300 font-bold tracking-widest mb-2">Quick Navigation</span><nav class="flex flex-col gap-2 text-xs sm:text-sm"><a class="transition-colors text-primary font-bold" data-path="home" href="#">Home</a><a class="text-slate-400 hover:text-white transition-colors" data-path="about" href="#tentang">About Brand</a><a class="text-slate-400 hover:text-white transition-colors" data-path="services" href="#layanan">Our Services</a><a class="text-slate-400 hover:text-white transition-colors" href="#testimoni">Community Voice</a><a class="text-slate-400 hover:text-white transition-colors" data-path="news" href="#berita">News &amp; Editorial</a><a class="text-slate-400 hover:text-white transition-colors" data-path="contact" href="#kontak">Contact</a></nav></div><div class="md:col-span-4 flex flex-col gap-2"><span class="text-xs uppercase text-slate-300 font-bold tracking-widest mb-2">Footwear Atelier</span><p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Jl. Senopati Raya No. 42, Kebayoran Baru, Jakarta Selatan, 12190, Indonesia</p><p class="text-xs sm:text-sm text-slate-400 mt-1">Crafted with pride in Bandung &amp; Tangerang workshops.</p></div></div><div class="pt-6 border-t border-white/[0.06] flex flex-col md:flex-row items-center justify-between gap-4"><p class="text-xs text-slate-400">© 2025 Shoees Indonesia. Hak cipta dilindungi.</p><div class="flex items-center gap-4"><span class="text-xs text-slate-400">Designed for Urban Movers</span><span class="text-xs text-secondary font-bold tracking-wider">JKT / BDO / ID</span></div></div></div></footer></body></html>
