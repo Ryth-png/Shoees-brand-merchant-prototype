@@ -76,7 +76,8 @@ export default function OrderPayPage() {
     ? JSON.parse(order.items_json || '[]')
     : [];
 
-  const whatsappConfirmLink = `https://wa.me/6281234567890?text=${encodeURIComponent(
+  const adminWhatsapp = siteConfig.contact.whatsappNumber || '628980309200';
+  const whatsappConfirmLink = `https://wa.me/${adminWhatsapp}?text=${encodeURIComponent(
     `Halo Admin Shoees, saya telah melakukan pembayaran via QRIS untuk pesanan ${order.order_number} sebesar Rp ${order.total_amount.toLocaleString('id-ID')}. Mohon bantuannya untuk diverifikasi. Terima kasih!`
   )}`;
 

@@ -807,7 +807,7 @@ export default function DashboardPage() {
 
                   const cleanPhone = order.user_whatsapp
                     ? order.user_whatsapp.replace(/[^0-9]/g, '').replace(/^0/, '62')
-                    : '6281234567890';
+                    : '628980309200';
 
                   const waText = `Halo Kak ${order.user_name}, kami dari Tim Official Shoees terkait pesanan Anda ${order.order_number}.`;
                   const waUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(waText)}`;

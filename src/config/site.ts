@@ -19,12 +19,13 @@ export const siteConfig = {
   contact: {
     address: 'Jl. Riau No. 88, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115',
     atelierAddress: 'Jl. Senopati Raya No. 42, Kebayoran Baru, Jakarta Selatan, 12190, Indonesia',
-    phone: '+62 812-3456-7890',
+    phone: '+62 898-0309-200',
     telephone: '(022) 7234-890',
     email: 'halo@shoees.co.id',
     partnershipEmail: 'partnership@shoees.co.id',
     operationalHours: 'Senin – Minggu: 09.00 – 21.00 WIB',
-    whatsapp: 'https://wa.me/6281234567890',
+    whatsapp: 'https://wa.me/628980309200',
+    whatsappNumber: '628980309200',
     mapLink: '', // Opsional / dilewati sesuai arahan pengguna
   },
   stats: [

@@ -101,8 +101,9 @@ export default function UserOrdersPage() {
                   ? JSON.parse(order.items_json || '[]')
                   : [];
 
+                const adminWhatsapp = siteConfig.contact.whatsappNumber || '628980309200';
                 const waMessage = `Halo Admin Shoees, saya ingin menanyakan perihal pesanan saya dengan nomor ${order.order_number}.`;
-                const waLink = `https://wa.me/6281234567890?text=${encodeURIComponent(waMessage)}`;
+                const waLink = `https://wa.me/${adminWhatsapp}?text=${encodeURIComponent(waMessage)}`;
 
                 return (
                   <div
