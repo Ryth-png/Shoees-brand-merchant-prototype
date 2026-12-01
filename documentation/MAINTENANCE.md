@@ -15,7 +15,7 @@ Dokumen ini digunakan untuk mencatat rencana pengembangan fitur lanjutan, pelapo
 ---
 
 ## Bug Diketahui
-*(Belum ada bug yang dilaporkan. Jika Anda menemukan tampilan yang kurang pas atau error di browser, catat di sini beserta langkah mereproduksinya).*
+- ✅ [30 November 2026] Login `admin@gmail.com` ditolak meski password `123456` digunakan. Penyebab: hash bcrypt akun bawaan tidak cocok. Sudah diperbaiki pada seed database lokal, `setup.gs`, dan pemulihan login otomatis di API autentikasi.
 
 ---
 
@@ -38,4 +38,23 @@ Dokumen ini digunakan untuk mencatat rencana pengembangan fitur lanjutan, pelapo
   - Halaman pembayaran QRIS (`/order/pay/[id]`): tiket nomor pesanan, barcode QRIS, salin total bayar, dan panduan transfer.
   - Halaman "Pesanan Anda" (`/orders`) terproteksi khusus pembeli dengan notifikasi status pesanan dinamis.
   - Dashboard Admin tab "Pesanan Masuk": verifikasi pembayaran, pembatalan dengan alasan, dan tautan langsung hubungi pembeli via WhatsApp.
+
+### [30 November 2026] - Penyelesaian langkah landing page
+- Menambahkan Google Maps embed pada bagian kontak melalui `src/config/site.ts` dan `ContactSection.tsx`.
+- Menambahkan tautan petunjuk arah Google Maps untuk pengguna mobile dan desktop.
+- Menambahkan halaman 404 aksesibel dengan tautan kembali ke beranda.
+- Menguji halaman utama pada lebar 375px, 768px, dan 1280px tanpa horizontal overflow yang terdeteksi.
+- Memastikan halaman yang tidak ditemukan menampilkan judul dan tautan kembali yang benar.
+
+### [30 November 2026] - Login production berhasil dibuka tetapi backend ditolak
+- Website production Vercel dapat membuka halaman login.
+- Login produksi mengembalikan error: `Unauthorized: Invalid secret token`.
+- Penyebab: nilai `APPS_SCRIPT_SECRET` pada Vercel tidak sama dengan Google Apps Script Script Properties.
+- Belum dinyatakan selesai sampai login production berhasil dan dashboard terbuka.
+
+### [1 Desember 2026] - Login production berhasil
+- Login `admin@gmail.com` berhasil melalui URL production Vercel.
+- Dashboard admin terbuka dan koneksi Google Apps Script dilaporkan aktif.
+- Dashboard masih menampilkan 0 pengguna dan 0 berita sampai `initTables()` dijalankan dan seed database tersedia.
+- Password bawaan `123456` masih harus segera diganti melalui menu Ganti Kata Sandi.
 

@@ -802,11 +802,24 @@ export default function DashboardPage() {
                   const items = Array.isArray(order.items_json)
                     ? order.items_json
                     : typeof order.items_json === 'string'
-                    ? JSON.parse(order.items_json || '[]')
+                    ? (() => {
+                        try {
+                          const parsed = JSON.parse(order.items_json || '[]');
+                          return Array.isArray(parsed) ? parsed : [];
+                        } catch {
+                          return [];
+                        }
+                      })()
                     : [];
 
-                  const cleanPhone = order.user_whatsapp
-                    ? order.user_whatsapp.replace(/[^0-9]/g, '').replace(/^0/, '62')
+                  const whatsappRaw =
+                    typeof order.user_whatsapp === 'string'
+                      ? order.user_whatsapp
+                      : order.user_whatsapp != null
+                      ? String(order.user_whatsapp)
+                      : '';
+                  const cleanPhone = whatsappRaw
+                    ? whatsappRaw.replace(/[^0-9]/g, '').replace(/^0/, '62')
                     : '628980309200';
 
                   const waText = `Halo Kak ${order.user_name}, kami dari Tim Official Shoees terkait pesanan Anda ${order.order_number}.`;
@@ -872,7 +885,7 @@ export default function DashboardPage() {
 
                         {/* Items */}
                         <div className="md:col-span-4 space-y-2">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant block">
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant block mb-2">
                             Item Dipesan:
                           </span>
                           {items.map((item: any, idx: number) => (

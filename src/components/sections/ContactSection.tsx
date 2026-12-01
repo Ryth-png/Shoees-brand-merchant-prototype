@@ -266,41 +266,48 @@ export function ContactSection() {
           {/* Right: Store Map Experience & Facilities */}
           <div className="lg:col-span-5 flex flex-col gap-6">
             {/* Visual Store Location Experience Card */}
-            <div className="relative w-full h-[360px] rounded-3xl overflow-hidden shadow-sm bg-gradient-to-br from-primary-container via-primary to-inverse-surface p-8 text-on-primary flex flex-col justify-between border border-primary/20">
-              <div className="relative z-10 flex items-start justify-between">
-                <div className="flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-bold text-white">
-                  <MapPin className="w-4 h-4 text-secondary-fixed" />
-                  <span>Flagship Destination</span>
-                </div>
-                <div className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white">
-                  <Compass className="w-5 h-5" />
-                </div>
-              </div>
-
-              <div className="relative z-10">
-                <span className="text-xs uppercase tracking-widest text-secondary-fixed font-bold block mb-1">
-                  Bandung Atelier & Hub
-                </span>
-                <h4 className="text-2xl font-extrabold text-white mb-2">
-                  {siteConfig.name} Flagship Store
-                </h4>
-                <p className="text-xs sm:text-sm text-primary-fixed-dim leading-relaxed max-w-sm mb-6">
-                  {siteConfig.contact.address}
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
+            <div className="relative w-full h-[360px] rounded-3xl overflow-hidden shadow-sm bg-surface-container-low border border-surface-container-high/60">
+              {siteConfig.contact.mapLink ? (
+                <>
+                  <iframe
+                    src={siteConfig.contact.mapLink}
+                    title={`Peta lokasi ${siteConfig.name} Flagship Store`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="absolute inset-0 w-full h-full border-0"
+                    allowFullScreen
+                  />
                   <a
-                    href={siteConfig.contact.whatsapp}
+                    href="https://www.google.com/maps/search/?api=1&query=Jl.%20Riau%20No.%2088,%20Citarum,%20Bandung"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary text-xs font-bold shadow-md hover:bg-secondary transition-all"
+                    className="absolute right-4 bottom-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-primary text-on-primary text-xs font-bold shadow-lg hover:bg-primary-container transition-colors"
                   >
-                    <span>Hubungi Store via WA</span>
+                    <Compass className="w-4 h-4" />
+                    <span>Buka Petunjuk Arah</span>
                   </a>
-                  <span className="text-xs text-primary-fixed-dim">
-                    {siteConfig.contact.operationalHours}
-                  </span>
+                </>
+              ) : (
+                <div className="w-full h-full p-8 flex flex-col justify-between bg-gradient-to-br from-primary-container via-primary to-inverse-surface text-on-primary">
+                  <div className="flex items-start justify-between">
+                    <div className="flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-bold text-white">
+                      <MapPin className="w-4 h-4 text-secondary-fixed" />
+                      <span>Flagship Destination</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span className="text-xs uppercase tracking-widest text-secondary-fixed font-bold block mb-1">
+                      Bandung Atelier &amp; Hub
+                    </span>
+                    <h4 className="text-2xl font-extrabold text-white mb-2">
+                      {siteConfig.name} Flagship Store
+                    </h4>
+                    <p className="text-xs sm:text-sm text-primary-fixed-dim leading-relaxed max-w-sm">
+                      {siteConfig.contact.address}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
 
             {/* Store Facilities Box */}

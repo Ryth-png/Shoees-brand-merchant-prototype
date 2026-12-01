@@ -60,6 +60,12 @@ const config: Config = {
       fontFamily: {
         sans: ['var(--font-plus-jakarta)', 'Plus Jakarta Sans', 'sans-serif'],
         display: ['var(--font-plus-jakarta)', 'Plus Jakarta Sans', 'sans-serif'],
+        'body-md': ['var(--font-plus-jakarta)', 'Plus Jakarta Sans', 'sans-serif'],
+      },
+      boxShadow: {
+        'subtle-card': '0 10px 30px -4px rgba(0, 40, 142, 0.06), 0 4px 12px -2px rgba(19, 27, 46, 0.04)',
+        'glow-pink': '0 8px 24px -4px rgba(183, 0, 77, 0.28)',
+        'glow-primary': '0 8px 24px -4px rgba(0, 40, 142, 0.22)',
       },
       spacing: {
         gutter: '1.5rem',

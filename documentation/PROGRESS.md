@@ -1,7 +1,7 @@
 # Progres Proyek - Shoees
 
-Terakhir diperbarui: 13 November 2026  
-Posisi saat ini: **Step 4 - Deploy & Maintenance (Siap Meluncur)**
+Terakhir diperbarui: 1 Desember 2026  
+Posisi saat ini: **Step 4 - Deploy & Maintenance (Production berhasil diuji, perlu inisialisasi data)**
 
 ---
 
@@ -9,27 +9,19 @@ Posisi saat ini: **Step 4 - Deploy & Maintenance (Siap Meluncur)**
 - [x] Inisiasi (data usaha & desain terkumpul)
 - [x] STEP 1 - Landing page
   - [x] Hero, About, Service, Berita/Post, Contact, Footer
-  - [x] Responsif & aksesibilitas dicek
+  - [x] Google Maps embed pada bagian kontak
+  - [x] Halaman 404 aksesibel
+  - [x] Responsif diuji pada 375px, 768px, dan 1280px
   - [x] Dikonfirmasi pengguna
-- [x] STEP 2 - User management & dashboard
-  - [x] Apps Script (`code.gs`, `setup.gs`) + inisiasi tabel
-  - [x] Login & register dengan bcrypt & JWT cookie
-  - [x] Dashboard: manajemen user, manajemen role, CRUD berita
-  - [x] Upload media lokal
-  - [x] Dikonfirmasi pengguna
-- [x] STEP 3 - Pemesanan Sepatu & Pembayaran QRIS
-  - [x] Barcode QRIS Resmi Shoees Standar Nasional (`/images/qris-shoees.svg`)
-  - [x] Formulir pemesanan sneaker lengkap (`/order`)
-  - [x] Halaman pembayaran QRIS (`/order/pay/[id]`)
-  - [x] Halaman "Pesanan Anda" (`/orders`) dengan status real-time
-  - [x] Dashboard Admin: Tab Manajemen Pesanan Masuk dengan tombol verifikasi & WhatsApp
-  - [x] Dikonfirmasi pengguna
-- [x] STEP 4 - Deploy & Maintenance
-  - [x] Panduan Deploy ke Vercel langkah demi langkah di [documentation/DEPLOYMENT.md](file:///c:/Users/rfryu/OneDrive/Desktop/Shooes%20Prototype%20Project/documentation/DEPLOYMENT.md)
-  - [x] Panduan Pemeliharaan & Backlog Fitur di [documentation/MAINTENANCE.md](file:///c:/Users/rfryu/OneDrive/Desktop/Shooes%20Prototype%20Project/documentation/MAINTENANCE.md)
-  - [x] Konfigurasi Vercel-friendly (Next.js App Router, Tailwind CSS, no perpetual background processes)
-  - [x] Checklist QA Keamanan (semua rahasia aman di `.gitignore`)
-  - [x] Siap dipublikasikan ke Vercel
+- [x] STEP 2 - Sistem akun dan dashboard terhubung
+- [x] STEP 3 - Pemesanan (dilewati sementara, QRIS belum tersedia)
+- [ ] STEP 4 - Deploy & maintenance
+  - [x] Website production aktif di Vercel
+  - [x] Environment secret production dikonfigurasi
+  - [x] Login admin production berhasil dan dashboard terbuka
+  - [ ] Jalankan `initTables()` dan seed data awal Google Spreadsheet
+  - [ ] Ganti password admin bawaan
+  - [ ] Uji CRUD berita dan pengujian production akhir
 
 ---
 

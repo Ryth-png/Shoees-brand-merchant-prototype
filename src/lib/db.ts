@@ -98,7 +98,7 @@ function getInitialLocalData(): LocalDBData {
         id: 'user-admin-default',
         name: 'Administrator Shoees',
         email: 'admin@gmail.com',
-        password_hash: '$2a$10$w8G.LpQJc62R59z0eLgB9.QO9cOtxa9uB.eY0e6kZ6J.H2uO0e1nC',
+        password_hash: '$2a$10$tFx1PqQWk.9gaCp.OEIJn.l6aatTNqTxWFHKLDHTCq7WImjixcpGe',
         role_id: 'admin',
         status: 'active',
         created_at: now,

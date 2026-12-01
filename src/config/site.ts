@@ -26,7 +26,7 @@ export const siteConfig = {
     operationalHours: 'Senin – Minggu: 09.00 – 21.00 WIB',
     whatsapp: 'https://wa.me/628980309200',
     whatsappNumber: '628980309200',
-    mapLink: '', // Opsional / dilewati sesuai arahan pengguna
+    mapLink: 'https://www.google.com/maps?q=Jl.%20Riau%20No.%2088,%20Citarum,%20Kec.%20Bandung%20Wetan,%20Kota%20Bandung,%20Jawa%20Barat%2040115&output=embed', // Embed peta Google dari alamat toko
   },
   stats: [
     { value: '150K+', label: 'Pasang Terjual' },

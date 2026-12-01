@@ -61,7 +61,7 @@ Sebelum menekan tombol Deploy, buka bagian **Environment Variables** di layar ko
 | Nama Variabel (Key) | Nilai (Value) | Keterangan |
 |---|---|---|
 | `APPS_SCRIPT_URL` | `https://script.google.com/macros/s/.../exec` | URL Web App Google Apps Script Anda (lihat [documentation/SETUP.md](file:///c:/Users/rfryu/OneDrive/Desktop/Shooes%20Prototype%20Project/documentation/SETUP.md)) |
-| `APPS_SCRIPT_SECRET` | `shoees_secure_local_dev_secret_2026` | Token rahasia yang sama dengan di Apps Script |
+| `APPS_SCRIPT_SECRET` | *(Gunakan nilai rahasia acak yang sama dengan Script Properties)* | Token rahasia server—jangan gunakan nilai demo saat production |
 | `JWT_SECRET` | *(Ketik teks acak panjang)* | Kunci pengaman sesi login pengguna |
 
 ---
@@ -79,13 +79,12 @@ Sebelum menekan tombol Deploy, buka bagian **Environment Variables** di layar ko
 
 Buka link website Vercel Anda dan coba langkah berikut:
 - [ ] Buka beranda utama dan coba navigasi menu (Home, Tentang, Layanan, Berita, Kontak).
-- [ ] Masuk ke `/login` menggunakan akun admin awal:
-  - **Email:** `admin@gmail.com`
-  - **Password:** `123456`
-- [ ] Masuk ke menu **Ganti Kata Sandi** di Dashboard dan ubah password menjadi kata sandi baru milik Anda yang kuat.
+- [ ] Masuk ke `/login` menggunakan kredensial admin bawaan lalu segera ganti password.
+  - [ ] Email: `admin@gmail.com`
+  - [ ] Gunakan password lama hanya untuk login pertama, lalu ganti menjadi password kuat.
 - [ ] Coba buat artikel berita baru dengan foto untuk memastikan data tersimpan.
-- [ ] Buka `/order` dan coba lakukan pemesanan sneaker hingga muncul halaman QRIS.
-- [ ] Cek menu **Pesanan Masuk** di dashboard admin untuk memastikan tiket pesanan masuk dengan baik.
+- [ ] (Dilewati untuk sementara) Pengujian pemesanan/QRIS sampai QRIS resmi tersedia.
+- [ ] (Dilewati untuk sementara) Pengujian pesanan masuk sampai sistem pemesanan diaktifkan.
 
 ---
 

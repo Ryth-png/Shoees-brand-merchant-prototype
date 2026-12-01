@@ -1,0 +1,625 @@
+<!DOCTYPE html><html class="dark" lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-error": "#690005",
+          "tertiary-fixed": "#c4e7ff",
+          "surface-tint": "#b4c5ff",
+          "tertiary": "#7bd0ff",
+          "surface-variant": "#31353e",
+          "error": "#ffb4ab",
+          "secondary": "#ffb2bf",
+          "surface-dim": "#0f131c",
+          "inverse-primary": "#0053db",
+          "on-tertiary": "#00354a",
+          "tertiary-fixed-dim": "#7bd0ff",
+          "on-background": "#dfe2ee",
+          "on-error-container": "#ffdad6",
+          "primary-fixed": "#dbe1ff",
+          "on-primary-fixed-variant": "#003ea8",
+          "error-container": "#93000a",
+          "background": "#0f131c",
+          "on-primary-fixed": "#00174b",
+          "on-secondary-fixed": "#3f0016",
+          "surface-container-highest": "#31353e",
+          "surface-bright": "#353942",
+          "on-secondary": "#660028",
+          "outline": "#8d90a0",
+          "on-primary-container": "#eeefff",
+          "on-surface-variant": "#c3c6d7",
+          "primary": "#b4c5ff",
+          "primary-fixed-dim": "#b4c5ff",
+          "surface-container": "#1c2028",
+          "secondary-container": "#e00460",
+          "surface-container-lowest": "#0a0e16",
+          "on-tertiary-fixed-variant": "#004c69",
+          "on-tertiary-container": "#e1f2ff",
+          "secondary-fixed": "#ffd9de",
+          "on-primary": "#002a78",
+          "on-tertiary-fixed": "#001e2c",
+          "inverse-on-surface": "#2c3039",
+          "primary-container": "#2563eb",
+          "on-secondary-fixed-variant": "#90003b",
+          "secondary-fixed-dim": "#ffb2bf",
+          "on-surface": "#dfe2ee",
+          "inverse-surface": "#dfe2ee",
+          "on-secondary-container": "#fff6f6",
+          "surface-container-low": "#181c24",
+          "tertiary-container": "#00759f",
+          "surface-container-high": "#262a33",
+          "outline-variant": "#434655",
+          "surface": "#0f131c"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin-mobile": "1rem",
+          "gutter": "1.5rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "margin": "2rem",
+          "space-xl": "2.5rem",
+          "space-lg": "1.5rem",
+          "space-2xl": "4rem",
+          "space-xs": "0.25rem",
+          "gutter-mobile": "1rem"
+        },
+        "fontFamily": {
+          "headline-md": ["Montserrat"],
+          "label-md": ["Inter"],
+          "headline-sm": ["Montserrat"],
+          "body-md": ["Inter"],
+          "display-mobile": ["Montserrat"],
+          "label-sm": ["Inter"],
+          "headline-lg-mobile": ["Montserrat"],
+          "label-lg": ["Montserrat"],
+          "body-sm": ["Inter"],
+          "headline-lg": ["Montserrat"],
+          "body-lg": ["Inter"],
+          "display": ["Montserrat"]
+        },
+        "fontSize": {
+          "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+          "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+          "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "display-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+          "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+          "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+          "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+          "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+          "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }]
+        }
+      }
+    }
+  }
+</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-white"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-[#0a0e16]/95 backdrop-blur-xl border-b border-[#252a36] shadow-[0_4px_24px_rgba(0,0,0,0.6)]"><div class="h-20 max-w-[1280px] mx-auto px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-xs text-headline-sm font-headline-sm text-white tracking-tight" data-path="beranda-&amp;-katalog" href="#"><span class="text-white font-extrabold tracking-tight">SHO<span class="tracking-normal">E</span>ES</span><span class="w-2.5 h-2.5 rounded-full bg-secondary-container inline-block mb-1 shadow-[0_0_8px_rgba(224,4,96,0.8)]"></span></a><nav class="hidden xl:flex items-center gap-space-xs"><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-slate-300 hover:text-white hover:bg-surface-container transition-all" data-path="beranda-&amp;-katalog" href="#">Beranda &amp; Katalog</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-slate-300 hover:text-white hover:bg-surface-container transition-all" data-path="detail-produk" href="#">Detail Produk</a><a aria-current="page" class="px-space-md py-space-sm transition-all bg-primary-container text-white font-bold rounded-lg shadow-[0_0_16px_rgba(37,99,235,0.4)]" data-path="keranjang-belanja" href="#">Keranjang Belanja</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-slate-300 hover:text-white hover:bg-surface-container transition-all" data-path="lacak-pesanan" href="#">Lacak Pesanan</a></nav></div><div class="flex items-center gap-space-md"><div class="flex items-center bg-surface-container-low p-1 rounded-full border border-[#252a36]"><button class="px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-container text-white font-bold shadow-xs" type="button">ID</button><button class="px-2.5 py-0.5 rounded-full font-label-sm text-label-sm text-slate-400 hover:text-white transition-colors" type="button">EN</button></div><button aria-label="Toggle Day/Night Mode" class="w-10 h-10 rounded-full bg-surface-container-low border border-[#252a36] flex items-center justify-center text-tertiary hover:text-white hover:bg-surface-container transition-colors shadow-sm" id="themeToggleBtn" onclick="(function(){ try { const ctx = new (window.AudioContext || window.webkitAudioContext)(); const osc = ctx.createOscillator(); const gain = ctx.createGain(); osc.type = 'sine'; osc.frequency.setValueAtTime(880, ctx.currentTime); osc.frequency.exponentialRampToValueAtTime(440, ctx.currentTime + 0.08); gain.gain.setValueAtTime(0.15, ctx.currentTime); gain.gain.linearRampToValueAtTime(0.01, ctx.currentTime + 0.08); osc.connect(gain); gain.connect(ctx.destination); osc.start(); osc.stop(ctx.currentTime + 0.08); } catch(e){} })()" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><a aria-label="Shopping Cart" class="relative w-10 h-10 rounded-full bg-surface-container-low border border-[#252a36] flex items-center justify-center text-slate-200 hover:text-white hover:bg-surface-container transition-colors" data-path="keranjang-belanja" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="absolute -top-1 -right-1 px-1.5 min-w-[20px] h-5 rounded-full bg-secondary-container text-white font-label-sm text-label-sm flex items-center justify-center shadow-[0_0_8px_rgba(224,4,96,0.6)]">3</span></a><div class="hidden sm:flex items-center gap-space-sm pl-space-xs py-1 pr-3 bg-surface-container-low border border-[#252a36] rounded-full"><div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-white"><span class="material-symbols-outlined text-white text-[18px]">person</span></div><div class="flex flex-col text-left pr-1"><span class="font-label-md text-label-md text-white leading-tight">Budi Santoso</span><span class="font-label-sm text-label-sm text-secondary font-bold">Gold Member</span></div></div></div></div></header><main class="w-full pt-20 bg-background min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Interactive State Scripts and Global Synchronization -->
+<script>
+    (function initShoeesCart() {
+      window.playShoeesBeep = function(pitch = 880) {
+        try {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(pitch, ctx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(pitch / 2, ctx.currentTime + 0.08);
+          gain.gain.setValueAtTime(0.12, ctx.currentTime);
+          gain.gain.linearRampToValueAtTime(0.01, ctx.currentTime + 0.08);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.08);
+        } catch(e) {}
+      };
+
+      // Cart Dynamic Computation State
+      window.cartState = {
+        itemQty: 1,
+        itemPrice: 649000,
+        originalPrice: 849000,
+        addonChecked: true,
+        addonPrice: 49000,
+        voucherApplied: true,
+        voucherDiscount: 50000,
+        coinsApplied: false,
+        coinDiscount: 15000
+      };
+
+      window.updateCartUI = function() {
+        const qtyEl = document.getElementById('qtyDisplay');
+        const itemSubtotalEl = document.getElementById('itemSubtotal');
+        const summaryNormalEl = document.getElementById('summaryNormal');
+        const summaryItemDiscountEl = document.getElementById('summaryItemDiscount');
+        const summaryCouponRowEl = document.getElementById('summaryCouponRow');
+        const summaryCoinsRowEl = document.getElementById('summaryCoinsRow');
+        const summaryTotalEl = document.getElementById('summaryTotal');
+        const summarySavingsEl = document.getElementById('summarySavings');
+        const checkoutBtnLabel = document.getElementById('checkoutBtnLabel');
+
+        const activeItemTotal = window.cartState.itemPrice * window.cartState.itemQty;
+        const activeAddonTotal = window.cartState.addonChecked ? window.cartState.addonPrice : 0;
+        const normalSubtotal = (window.cartState.originalPrice * window.cartState.itemQty) + activeAddonTotal;
+        const currentProductSubtotal = activeItemTotal + activeAddonTotal;
+        const productDiscount = normalSubtotal - currentProductSubtotal;
+
+        let totalDiscount = productDiscount;
+        if (window.cartState.voucherApplied) totalDiscount += window.cartState.voucherDiscount;
+        if (window.cartState.coinsApplied) totalDiscount += window.cartState.coinDiscount;
+
+        const grandTotal = Math.max(0, normalSubtotal - totalDiscount);
+
+        if (qtyEl) qtyEl.textContent = window.cartState.itemQty;
+        if (itemSubtotalEl) itemSubtotalEl.textContent = 'Rp ' + activeItemTotal.toLocaleString('id-ID');
+        if (summaryNormalEl) summaryNormalEl.textContent = 'Rp ' + normalSubtotal.toLocaleString('id-ID');
+        if (summaryItemDiscountEl) summaryItemDiscountEl.textContent = '-Rp ' + productDiscount.toLocaleString('id-ID');
+        
+        if (summaryCouponRowEl) {
+          summaryCouponRowEl.style.display = window.cartState.voucherApplied ? 'flex' : 'none';
+        }
+        if (summaryCoinsRowEl) {
+          summaryCoinsRowEl.style.display = window.cartState.coinsApplied ? 'flex' : 'none';
+        }
+
+        if (summaryTotalEl) summaryTotalEl.textContent = 'Rp ' + grandTotal.toLocaleString('id-ID');
+        if (summarySavingsEl) summarySavingsEl.textContent = 'Hemat Rp ' + totalDiscount.toLocaleString('id-ID');
+
+        const totalItemsCount = window.cartState.itemQty + (window.cartState.addonChecked ? 1 : 0);
+        if (checkoutBtnLabel) checkoutBtnLabel.textContent = `Lanjut ke Checkout (${totalItemsCount} Item)`;
+      };
+
+      window.modifyQty = function(delta) {
+        window.cartState.itemQty = Math.max(1, Math.min(10, window.cartState.itemQty + delta));
+        window.playShoeesBeep(720 + window.cartState.itemQty * 30);
+        window.updateCartUI();
+      };
+
+      window.toggleAddon = function(checkbox) {
+        window.cartState.addonChecked = checkbox.checked;
+        window.playShoeesBeep(checkbox.checked ? 960 : 480);
+        window.updateCartUI();
+      };
+
+      window.toggleCoinRedemption = function(input) {
+        window.cartState.coinsApplied = input.checked;
+        window.playShoeesBeep(input.checked ? 1040 : 540);
+        window.updateCartUI();
+      };
+
+      window.removeVoucher = function() {
+        window.cartState.voucherApplied = false;
+        const badgeEl = document.getElementById('appliedVoucherBadge');
+        if (badgeEl) badgeEl.style.display = 'none';
+        window.playShoeesBeep(440);
+        window.updateCartUI();
+      };
+
+      window.applyVoucher = function() {
+        const input = document.getElementById('voucherInput');
+        if (input && input.value.trim().toUpperCase() === 'URBANLAUNCH') {
+          window.cartState.voucherApplied = true;
+          const badgeEl = document.getElementById('appliedVoucherBadge');
+          if (badgeEl) badgeEl.style.display = 'flex';
+          window.playShoeesBeep(1120);
+          window.updateCartUI();
+        } else if (input) {
+          window.playShoeesBeep(320);
+          input.classList.add('bg-error-container');
+          setTimeout(() => input.classList.remove('bg-error-container'), 600);
+        }
+      };
+
+      window.addCrossellItem = function(name, price) {
+        window.playShoeesBeep(1200);
+        alert(`"${name}" berhasil ditambahkan ke tas belanja!`);
+      };
+    })();
+  </script>
+<!-- Sub-Header Progress Bar & Shipping Notification -->
+<section class="w-full bg-[#141822] py-space-sm border-b border-[#252a36]">
+<div class="max-w-[1280px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-pulse inline-block shadow-[0_0_8px_rgba(224,4,96,0.8)]"></span>
+<span class="font-label-md text-label-md text-on-surface">
+            Kupon Aktif: <strong class="text-tertiary font-bold tracking-wider">URBANLAUNCH</strong> (-Rp 50.000)
+          </span>
+<span class="hidden sm:inline text-outline font-bold">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden sm:inline">
+            Pengiriman langsung dari Workshop Cibaduyut, Bandung
+          </span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-tertiary">local_shipping</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wide">Free Ongkir Se-Jawa Aktif</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Bag Content Workspace -->
+<div class="max-w-[1280px] mx-auto px-margin py-space-lg w-full">
+<!-- Breadcrumb & Header Info -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<nav class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors text-slate-400" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">Keranjang Belanja</span>
+</nav>
+<div class="flex flex-wrap items-baseline justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-md text-headline-md text-white tracking-tight">
+            Keranjang Belanja Anda
+          </h1>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high border border-[#252a36] font-label-md text-label-md text-tertiary font-bold">
+            2 Produk
+          </span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-white hover:underline flex items-center gap-1 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+          Lanjut Belanja Siluet Lain
+        </a>
+</div>
+<!-- Free Shipping Milestone Progress Bar Card -->
+<div id="draftBanner" class="mt-space-xs p-space-md rounded-xl bg-surface-container-low border border-tertiary/30 bg-gradient-to-r from-surface-container-low via-[#002a78]/50 to-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.3)] flex flex-col sm:flex-row sm:items-center justify-between gap-space-md transition-all duration-300"><div class="flex items-start gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary flex-shrink-0 mt-0.5 shadow-sm"><span class="material-symbols-outlined text-[22px]">bookmark_added</span></div><div class="flex flex-col gap-1"><div class="flex items-center gap-2"><span class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-container/20 border border-secondary-container/40 text-secondary font-label-sm text-label-sm font-extrabold uppercase tracking-wider"><span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse shadow-[0_0_8px_rgba(224,4,96,0.8)]"></span>DRAFT CHECKOUT SIAP</span><span class="font-label-sm text-label-sm text-tertiary font-bold">Tersimpan Otomatis</span></div><p class="font-body-sm text-body-sm text-slate-200">Penerima: <strong class="text-white font-semibold">Budi Santoso</strong> (Senopati, Jaksel) <span class="text-outline">•</span> JNE Instant <span class="text-outline">•</span> QRIS Siap Bayar</p></div></div><div class="flex items-center gap-space-xs self-end sm:self-center"><button type="button" onclick="window.openDraftCheckoutModal()" class="px-3.5 py-2 rounded-lg bg-primary-container hover:bg-blue-600 text-white font-label-md text-label-md font-bold flex items-center gap-1 transition-all active:scale-95 shadow-[0_0_12px_rgba(37,99,235,0.4)]">Lanjutkan Checkout (Draft Budi Santoso) <span class="material-symbols-outlined text-[16px]">arrow_forward</span></button><button type="button" onclick="if(window.playShoeesBeep) window.playShoeesBeep(380); const b = document.getElementById('draftBanner'); if(b) b.remove();" aria-label="Hapus draft" class="w-8 h-8 rounded-lg hover:bg-surface-container text-slate-400 hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">close</span></button></div></div><div class="mt-space-xs p-space-md rounded-xl bg-surface-container-low border border-[#252a36] shadow-[0_4px_20px_rgba(0,0,0,0.3)] flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">rocket_launch</span>
+<span class="font-label-md text-label-md text-slate-200">
+              Tambah <strong class="text-secondary font-bold">Rp 51.000</strong> lagi untuk <strong class="text-white">Bebas Ongkir Instant Se-Indonesia!</strong>
+</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-extrabold bg-[#002a78]/50 border border-primary/30 px-2.5 py-0.5 rounded-full">
+            85% Tercapai
+          </span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden relative border border-slate-700/50">
+<div class="h-full bg-gradient-to-r from-primary-container via-tertiary to-secondary-container rounded-full transition-all duration-500 shadow-[0_0_12px_rgba(37,99,235,0.6)]" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+<!-- Main Grid: Items Column (Left 8-col) vs Sticky Order Summary (Right 4-col) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT SECTION: Product Line-Items (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- Table Control Strip -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-low border border-[#252a36] rounded-xl shadow-sm">
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-5 h-5 rounded border-slate-600 bg-surface-container text-primary-container focus:ring-primary-container focus:ring-offset-background cursor-pointer" type="checkbox">
+<span class="font-label-md text-label-md text-white font-bold">Pilih Semua (2 Item)</span>
+</label>
+<div class="flex items-center gap-space-md">
+<button class="font-label-sm text-label-sm text-slate-400 hover:text-error flex items-center gap-1 transition-colors" onclick="playShoeesBeep(400)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_sweep</span>
+              Hapus Terpilih
+            </button>
+<span class="text-outline-variant font-bold">|</span>
+<button class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite_border</span>
+              Pindahkan ke Wishlist
+            </button>
+</div>
+</div>
+<!-- PRODUCT CARD 1: Primary Sneaker (Shoees Aura 01 Kinetic) -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.3)] flex flex-col gap-space-md hover:border-slate-600 transition-all">
+<div class="flex flex-col sm:flex-row items-start gap-space-md">
+<!-- Row Checkbox & Media Aspect Container -->
+<div class="flex items-center gap-space-sm self-start">
+<input checked="" class="w-5 h-5 rounded border-slate-600 bg-surface-container text-primary-container focus:ring-primary-container focus:ring-offset-background cursor-pointer mt-2" type="checkbox">
+<div class="relative w-28 h-28 sm:w-36 sm:h-36 rounded-xl bg-surface-container-lowest border border-[#252a36] overflow-hidden flex-shrink-0 group">
+<img alt="Shoees Aura 01 Kinetic Cyber Neon White Sneakers" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300 brightness-95 contrast-105" src="https://lh3.googleusercontent.com/aida/ALJJyrBXmjBmV5adECWGCCyyFrVm-ZmE09AvzM59abzu5zR6aFtFINEiixJxTVNM4aQI28pkRCOLH55XXzkGjxL7g71HBVW6ewu_cQCMZKZg2RRuaNTM_lZS_h-3c3QWgm0b1JpZJGdESEKwlY_TxTqOYGuLV92zXIAP_SmOj6_OM1CUgFFxU3kQBbJgoGn4OZwd59JNl0AmEMzLQVZMcH7vqwnAY-KVOqhdng5mhY4jSdMKdg">
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-white font-label-sm text-label-sm uppercase tracking-wider font-extrabold shadow-[0_0_8px_rgba(224,4,96,0.6)]">
+                  -24%
+                </span>
+</div>
+</div>
+<!-- Specs & Detail Column -->
+<div class="flex-1 flex flex-col justify-between h-full gap-space-xs min-w-0">
+<div class="flex flex-col gap-1">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Heritage Velocity Series</span>
+<h2 class="font-headline-sm text-headline-sm text-white font-bold leading-tight hover:text-tertiary cursor-pointer transition-colors">
+                      Shoees Aura 01 Kinetic
+                    </h2>
+</div>
+<!-- Quick actions -->
+<div class="flex items-center gap-space-xs text-slate-400">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container hover:text-secondary flex items-center justify-center transition-colors" onclick="playShoeesBeep(980)" title="Simpan ke Favorit" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container hover:text-error flex items-center justify-center transition-colors" onclick="playShoeesBeep(350)" title="Hapus Produk" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs font-body-sm text-body-sm text-slate-300 mt-1">
+<span class="px-2.5 py-0.5 bg-surface-container border border-[#252a36] rounded-md font-label-sm text-label-sm text-slate-200">Varian: Cyber Neon White</span>
+<span class="px-2.5 py-0.5 bg-surface-container border border-[#252a36] rounded-md font-label-sm text-label-sm text-slate-200">Ukuran: EUR 42 (26.5 cm)</span>
+<button class="text-tertiary hover:underline font-label-sm text-label-sm font-semibold ml-1" type="button">Ubah Varian</button>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">inventory_2</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Tersisa 4 pasang di Workshop Bandung</span>
+</div>
+</div>
+<!-- Price & Quantity Row -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-sm mt-space-xs border-t border-[#252a36]">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-white font-bold tracking-tight" id="itemSubtotal">
+                      Rp 649.000
+                    </span>
+<span class="font-body-sm text-body-sm text-outline line-through">
+                      Rp 849.000
+                    </span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Hemat Rp 200.000 / pasang</span>
+</div>
+<!-- Custom Stepper Quantity -->
+<div class="flex items-center bg-surface-container border border-[#252a36] rounded-xl p-1 shadow-inner">
+<button aria-label="Kurangi Kuantitas" class="w-8 h-8 rounded-lg bg-surface-container-high hover:bg-surface-bright text-white flex items-center justify-center font-bold transition-all active:scale-95 shadow-sm" onclick="modifyQty(-1)" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-10 text-center font-label-lg text-label-lg font-bold text-white" id="qtyDisplay">1</span>
+<button aria-label="Tambah Kuantitas" class="w-8 h-8 rounded-lg bg-surface-container-high hover:bg-surface-bright text-white flex items-center justify-center font-bold transition-all active:scale-95 shadow-sm" onclick="modifyQty(1)" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Note to Seller Collapsible/Input Box -->
+<div class="bg-surface-container rounded-xl p-space-sm border border-[#252a36] flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">edit_note</span>
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-slate-300 font-bold" for="sellerNote">Catatan Khusus untuk Workshop &amp; Pengrajin:</label>
+<span class="font-label-sm text-label-sm text-outline">Opsional</span>
+</div>
+<input class="w-full bg-surface-container-lowest border border-[#252a36] rounded-lg px-3 py-1.5 text-body-sm font-body-sm text-white focus:outline-none focus:border-tertiary focus:ring-1 focus:ring-tertiary shadow-sm" id="sellerNote" placeholder="Tulis permintaan khusus terkait kardus, tali sepatu ekstra, dll..." type="text" value="Double box packaging mohon dicek kerapiannya, untuk kado ulang tahun.">
+</div>
+</div>
+</div>
+<!-- PRODUCT CARD 2: Add-on Accessory (Care Kit) -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.3)] flex flex-col sm:flex-row items-center justify-between gap-space-md hover:border-slate-600 transition-all">
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<input checked="" class="w-5 h-5 rounded border-slate-600 bg-surface-container text-primary-container focus:ring-primary-container focus:ring-offset-background cursor-pointer flex-shrink-0" onchange="toggleAddon(this)" type="checkbox">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest border border-[#252a36] overflow-hidden flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover brightness-95" data-alt="Shoees protective shoe crease guards and carbon sneaker deodorizer scent pods set resting on a sleek white reflective surface, studio product shot in soft cool tones with cobalt blue brand tag." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAifdHeXwm3q85EZ8mYEn1S1-rB6bukWx3H-rOW5nshgMCDr7rOHSxnWnLlTiqdLzgZ5w_SKUZC4mWVLchkx4oECyrQk3l8EBTd6VvjASpL6ezSDGL7SWinKGXvyjkN7yv1hP9IwqeiANjjTanQJ4sk4xdHIsHjfTHD9wkgz1rAZ_-h7xIwVfsO_msrbNtnM6X0IdkbffI3IN0Qq473yFoq165R6uwoov8hNEjOCrg">
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-[#002a78]/60 text-tertiary border border-tertiary/30 font-bold rounded">Bundle Proteksi</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Rekomendasi Ahli</span>
+</div>
+<h3 class="font-headline-sm text-[16px] text-white font-bold leading-snug mt-0.5">Shoees Crease Protectors &amp; Scent Pods</h3>
+<p class="font-body-sm text-body-sm text-slate-400">Menjaga lekukan toe-box tetap mulus &amp; bebas bau apek</p>
+</div>
+</div>
+<div class="flex items-center justify-between w-full sm:w-auto sm:gap-space-lg">
+<div class="text-right">
+<span class="font-headline-sm text-[18px] text-white font-bold">+Rp 49.000</span>
+<span class="block font-label-sm text-label-sm text-outline line-through">Rp 85.000</span>
+</div>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container text-outline hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Cross-sell Recommendations: "Sering Dibeli Bersama Sepatu Ini" -->
+<div class="mt-space-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[24px]">recommend</span>
+<h3 class="font-headline-sm text-headline-sm text-white font-bold">Pelengkap Sempurna Sepatu Anda</h3>
+</div>
+<span class="font-label-sm text-label-sm text-slate-400 font-medium hidden sm:inline">Dipilih khusus untuk seri Aura</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Cross-sell Item 1 -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-sm shadow-[0_4px_16px_rgba(0,0,0,0.3)] flex flex-col justify-between gap-space-sm group hover:-translate-y-1 hover:border-slate-600 transition-all">
+<div class="relative w-full h-36 rounded-lg bg-surface-container-lowest overflow-hidden border border-[#252a36]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform brightness-90" data-alt="Pack of high performance streetwear socks in pristine off white and cobalt accents, cushioned arch support studio display on minimal podium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbKpUZ0DTQgrIxApdG_WagBAJzNC1SVsnNj7EPlI6CwAZ3eyXM8j3-1Np6NYC4ZWH_KTHO6rFDqWgCRenTccxGplaKhZ81foJ_9aXeLlZCHnKnryGPS7V6_W9VRFkwgHbjJf5o7X8srpasaKaZuJFa8ga87AtkRXebk9rd9fb-00--BJm0t0HJwuk0MhPyCFVPTRaqYxObi00zJilwDKtjrBas59uGIt0eBczLbUOH">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-[#0a0e16]/80 backdrop-blur-sm border border-slate-700 font-label-sm text-label-sm text-tertiary font-bold shadow-xs">
+                  Bahan Katun Bambu
+                </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-white font-bold truncate">Shoees Microfiber Cushioned Socks</h4>
+<p class="font-body-sm text-body-sm text-slate-400">Tebal 3.5mm anti blister</p>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-sm text-[16px] text-white font-bold">Rp 35.000</span>
+<span class="font-label-sm text-label-sm text-outline line-through">Rp 50.000</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container border border-[#252a36] hover:bg-primary-container hover:text-white font-label-md text-label-md text-tertiary font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95" onclick="addCrossellItem('Shoees Microfiber Socks', 35000)" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+                + Tambah ke Tas
+              </button>
+</div>
+<!-- Cross-sell Item 2 -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-sm shadow-[0_4px_16px_rgba(0,0,0,0.3)] flex flex-col justify-between gap-space-sm group hover:-translate-y-1 hover:border-slate-600 transition-all">
+<div class="relative w-full h-36 rounded-lg bg-surface-container-lowest overflow-hidden border border-[#252a36]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform brightness-90" data-alt="Hydro Shield nano crep spray aerosol can for footwear water repellent protection, minimal matte container styling with deep cobalt label." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDexo29rK2DTQWxNC6NoSS6m6Ih1osrkyqGymSpwqsN_jCPhMVK45LyoKJKipqdY6RNutqin9aaa0AoZYPMJJ_Lnq3UrMrmZQmxxMb9uRF_PBLCfraJX1pCJ31TYp86omHLpBXfZZXgVsLOxQZ6RLeAkR9dgt1tEmiL94VCfj0EIOU-MEBfhp1MKjWqq3fxa-FBdikbDQE6YhcqZedMsLq2xLk23cpbwZUi68j8uS5o">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-secondary-container text-white font-label-sm text-label-sm font-bold shadow-xs">
+                  Best Seller
+                </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-white font-bold truncate">Hydro-Shield Crep Spray 150ml</h4>
+<p class="font-body-sm text-body-sm text-slate-400">Proteksi air &amp; lumpur hujan</p>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-sm text-[16px] text-white font-bold">Rp 79.000</span>
+<span class="font-label-sm text-label-sm text-outline line-through">Rp 99.000</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container border border-[#252a36] hover:bg-primary-container hover:text-white font-label-md text-label-md text-tertiary font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95" onclick="addCrossellItem('Hydro-Shield Nano Crep Spray', 79000)" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+                + Tambah ke Tas
+              </button>
+</div>
+<!-- Cross-sell Item 3 -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-sm shadow-[0_4px_16px_rgba(0,0,0,0.3)] flex flex-col justify-between gap-space-sm group hover:-translate-y-1 hover:border-slate-600 transition-all">
+<div class="relative w-full h-36 rounded-lg bg-surface-container-lowest overflow-hidden border border-[#252a36]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform brightness-90" data-alt="Foam cleaning pump bottle for premium leather and mesh athletic sneakers with soft horsehair bristle cleaning brush alongside, studio product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIslRDnn0VmJ3UwWNXcHRxPuMhb-uLSjKvhm-wXHFioOKQkcDRxLuu6csis4qDI8AleUdHRHYSXKiOjWxxADOGWVdWroEfXH7xi2xnbECGw5Z6alX5UE9MoHbkhIEQJlmVgINLfeR1HWA0fBndYYLr4oF1efeKhz_wqNXp1-URDGw9eEic9X36L7cPviY05jJjVxmS0Nf43v71FMd4O-FBUOb7GlZRXPH8avUoRpXe">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-[#0a0e16]/80 backdrop-blur-sm border border-slate-700 font-label-sm text-label-sm text-tertiary font-bold shadow-xs">
+                  Natural Formula
+                </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-white font-bold truncate">Pembersih Sol Foam Cleaner 100ml</h4>
+<p class="font-body-sm text-body-sm text-slate-400">Formula tanpa bilas air</p>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-sm text-[16px] text-white font-bold">Rp 45.000</span>
+<span class="font-label-sm text-label-sm text-outline line-through">Rp 65.000</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container border border-[#252a36] hover:bg-primary-container hover:text-white font-label-md text-label-md text-tertiary font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95" onclick="addCrossellItem('Pembersih Sol Foam Cleaner', 45000)" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+                + Tambah ke Tas
+              </button>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT SECTION: Sticky Order Summary & Promos (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md sticky top-24">
+<!-- Voucher Promo Input Card -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.3)] flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">confirmation_number</span>
+<h3 class="font-headline-sm text-[18px] text-white font-bold">Voucher Promo &amp; Diskon</h3>
+</div>
+<div class="flex items-center gap-space-xs">
+<input class="flex-1 bg-surface-container-lowest border border-[#252a36] px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-white uppercase tracking-wider focus:outline-none focus:border-tertiary focus:ring-1 focus:ring-tertiary" id="voucherInput" placeholder="Ketik kode kupon..." type="text" value="URBANLAUNCH">
+<button class="px-4 py-2.5 rounded-lg bg-primary-container hover:bg-blue-600 text-white font-label-md text-label-md font-bold transition-all active:scale-95 shadow-[0_0_12px_rgba(37,99,235,0.4)]" onclick="applyVoucher()" type="button">
+              Gunakan
+            </button>
+</div>
+<!-- Applied Coupon Tag -->
+<div class="flex items-center justify-between p-2.5 bg-[#e00460]/15 border border-secondary-container/40 rounded-lg" id="appliedVoucherBadge">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">loyalty</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-white font-bold leading-tight">URBANLAUNCH Aktif</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Potongan Diskon -Rp 50.000</span>
+</div>
+</div>
+<button class="text-secondary hover:text-white p-1 rounded-full hover:bg-secondary-container/30 transition-colors" onclick="removeVoucher()" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Coins Redemption Toggle -->
+<label class="flex items-center justify-between p-space-sm bg-surface-container border border-[#252a36] rounded-lg cursor-pointer select-none hover:bg-surface-container-high transition-colors mt-1">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-amber-400 text-[20px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-white font-bold leading-tight">Tukarkan 1.500 Koin Shoees</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Hemat Rp 15.000</span>
+</div>
+</div>
+<input class="w-5 h-5 rounded border-slate-600 bg-surface-container-lowest text-primary-container focus:ring-primary-container focus:ring-offset-background cursor-pointer" onchange="toggleCoinRedemption(this)" type="checkbox">
+</label>
+</div>
+<!-- Sticky Order Summary Card -->
+<div class="bg-surface-container-low border border-[#252a36] rounded-xl p-space-lg shadow-[0_4px_28px_rgba(0,0,0,0.4)] flex flex-col gap-space-md">
+<h3 class="font-headline-sm text-headline-sm text-white font-bold">Ringkasan Belanja</h3>
+<!-- Breakdown list -->
+<div class="flex flex-col gap-space-sm font-body-md text-body-md text-slate-300">
+<div class="flex justify-between items-center">
+<span class="text-slate-400">Total Harga Normal</span>
+<span class="text-white font-medium" id="summaryNormal">Rp 898.000</span>
+</div>
+<div class="flex justify-between items-center text-secondary">
+<span>Total Diskon Produk</span>
+<span class="font-semibold" id="summaryItemDiscount">-Rp 200.000</span>
+</div>
+<div class="flex justify-between items-center text-secondary" id="summaryCouponRow">
+<span>Diskon Kupon (URBANLAUNCH)</span>
+<span class="font-semibold">-Rp 50.000</span>
+</div>
+<div class="flex justify-between items-center text-secondary" id="summaryCoinsRow" style="display: none;">
+<span>Koin Shoees Ditukarkan</span>
+<span class="font-semibold">-Rp 15.000</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-slate-400">Estimasi Ongkos Kirim</span>
+<div class="text-right">
+<span class="text-tertiary font-bold">GRATIS</span>
+<span class="block font-label-sm text-label-sm text-outline line-through">Rp 32.000</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-slate-400">Biaya Asuransi Pengiriman</span>
+<span class="text-tertiary font-bold">Bebas Biaya</span>
+</div>
+</div>
+<!-- Divider Tonal Strip -->
+<div class="w-full h-px bg-[#252a36]"></div>
+<!-- Total Calculation -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-baseline">
+<span class="font-label-lg text-label-lg text-slate-300 font-bold">Total Pembayaran</span>
+<span class="font-headline-md text-headline-md text-white font-extrabold tracking-tight" id="summaryTotal">
+                Rp 599.000
+              </span>
+</div>
+<div class="flex justify-end">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/40 border border-secondary-container/60 text-secondary font-label-sm text-label-sm font-extrabold" id="summarySavings">
+                Hemat Rp 250.000
+              </span>
+</div>
+</div>
+<!-- Prominent Checkout CTA Button -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container border border-tertiary/30 shadow-xs"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-[20px]">bookmark_check</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-white font-bold leading-tight">Draft Checkout Siap</span><span class="font-label-sm text-label-sm text-slate-400">Alamat &amp; Kurir Budi Santoso</span></div></div><button type="button" onclick="window.openDraftCheckoutModal()" class="px-2.5 py-1 rounded-md bg-primary-container/20 border border-primary/30 hover:bg-primary-container hover:text-white text-tertiary font-label-sm text-label-sm font-bold flex items-center gap-1 transition-colors">Buka Draft <span class="material-symbols-outlined text-[14px]">launch</span></button></div><a class="w-full py-4 rounded-xl bg-secondary-container hover:bg-pink-600 text-white font-label-lg text-label-lg font-extrabold flex items-center justify-center gap-2 shadow-[0_0_24px_rgba(224,4,96,0.5)] hover:shadow-[0_0_32px_rgba(224,4,96,0.7)] hover:scale-[1.02] active:scale-[0.99] transition-all text-center" href="#" onclick="event.preventDefault(); window.openDraftCheckoutModal();">
+<span id="checkoutBtnLabel">Lanjut ke Checkout (2 Item)</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<!-- Payment Protection & Guarantee Badges -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm text-slate-300 font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px]">verified</span>
+<span>100% Produk Asli Karya Pengrajin Cibaduyut</span>
+</div>
+<div class="flex items-center gap-space-sm text-slate-300 font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px]">swap_horizontal_circle</span>
+<span>Garansi Tukar Ukuran 14 Hari Bebas Repot</span>
+</div>
+<div class="flex items-center gap-space-sm text-slate-300 font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px]">lock</span>
+<span>256-Bit SSL Secured Checkout &amp; QRIS Otomatis</span>
+</div>
+</div>
+</div>
+<!-- Help Card / Live Concierge Assistance -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-[#252a36] flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-tertiary border border-[#252a36]">
+<span class="material-symbols-outlined text-[22px]">headset_mic</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-white font-bold">Butuh Bantuan Ukuran?</span>
+<span class="font-body-sm text-body-sm text-slate-400">Tim Shoees Concierge siaga 24/7</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-lg bg-surface-container border border-[#252a36] hover:bg-surface-container-high font-label-sm text-label-sm text-tertiary font-bold shadow-xs transition-colors" type="button">
+            Chat WA
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-[#0a0e16] border-t border-[#252a36] text-slate-400 mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-gutter mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs text-headline-sm font-headline-sm text-white tracking-tight"><span class="text-white font-extrabold">SHO<span class="tracking-normal">E</span>ES</span><span class="w-2.5 h-2.5 rounded-full bg-secondary-container inline-block mb-1 shadow-[0_0_8px_rgba(224,4,96,0.8)]"></span></div><p class="font-body-md text-body-md text-slate-400 pr-gutter max-w-md">Pelopor kenyamanan siluet streetwear kontemporer Indonesia. Merangkul presisi craftsmanship lokal berstandar global untuk penjelajah urban dinamis.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="material-symbols-outlined text-tertiary text-[22px]">verified</span><span class="font-label-md text-label-md text-slate-200">100% Karya Artisan &amp; Kulit Asli Lokal</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-white font-bold">Navigasi Cepat</h3><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" data-path="beranda-&amp;-katalog" href="#">Koleksi Terbaru</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" data-path="detail-produk" href="#">Sneakers Seri Heritage</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" data-path="keranjang-belanja" href="#">Keranjang Saya</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" data-path="lacak-pesanan" href="#">Cek Resi &amp; Status Kirim</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" data-path="panduan-ukuran" href="#">Panduan Ukuran (Size Guide)</a></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-white font-bold">Layanan Pelanggan</h3><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" href="#">Bantuan &amp; FAQ</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" href="#">Kebijakan Garansi 30 Hari</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" href="#">Pengembalian &amp; Tukar Size</a><a class="font-body-sm text-body-sm text-slate-400 hover:text-tertiary transition-colors" href="#">Hubungi WhatsApp Concierge</a></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-white font-bold">Studio &amp; Toko Resmi</h3><div class="font-body-sm text-body-sm text-slate-400 flex flex-col gap-1"><span class="font-bold text-slate-200">Atelier Bandung</span><span>Jl. R.E. Martadinata No. 128, Riau, Bandung</span></div><div class="font-body-sm text-body-sm text-slate-400 flex flex-col gap-1 pt-1"><span class="font-bold text-slate-200">Flagship Jakarta</span><span>Senopati Suites Arcade No. 42, Kebayoran Baru, Jakarta Selatan</span></div></div></div><div class="grid grid-cols-1 md:grid-cols-3 gap-gutter py-space-md border-y border-[#252a36] bg-surface-container-low/60 rounded-xl px-space-md mb-space-lg"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-[24px]">local_shipping</span><div class="flex flex-col"><span class="font-label-md text-label-md text-white font-bold">Bebas Ongkir Seluruh Nusantara</span><span class="font-body-sm text-body-sm text-slate-400">Min. pembelanjaan IDR 750.000</span></div></div><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-[24px]">published_with_changes</span><div class="flex flex-col"><span class="font-label-md text-label-md text-white font-bold">Jaminan Tukar Ukuran Instan</span><span class="font-body-sm text-body-sm text-slate-400">30 hari pengembalian tanpa syarat rumit</span></div></div><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span><div class="flex flex-col"><span class="font-label-md text-label-md text-white font-bold">100% Produk Original &amp; Bersertifikat</span><span class="font-body-sm text-body-sm text-slate-400">Langsung dari bengkel kreasi kami</span></div></div></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-slate-400"><p>© 2025 PT Shoees Kreasi Indonesia. Hak Cipta Dilindungi Undang-Undang.</p><div class="flex items-center gap-space-md"><a class="hover:text-tertiary transition-colors" href="#">Syarat &amp; Ketentuan</a><a class="hover:text-tertiary transition-colors" href="#">Kebijakan Privasi</a><a class="hover:text-tertiary transition-colors" href="#">Sertifikasi Mutu</a></div></div></div></footer>
+
+
+<!-- Draft Checkout Instant Preview Modal & Toast UI --><div id="checkoutToast" class="fixed top-24 right-6 z-50 bg-[#141822] border border-tertiary/40 rounded-xl px-4 py-3 shadow-[0_4px_24px_rgba(0,0,0,0.6)] flex items-center gap-3 transition-all duration-300 pointer-events-none opacity-0 translate-y-[-12px]"><span class="material-symbols-outlined text-secondary text-[22px] animate-pulse">auto_awesome</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wide uppercase">Draft Checkout Dimuat</span><span class="font-body-sm text-body-sm text-slate-100">✨ Memuat data checkout otomatis dari draft: <strong class="text-white">Budi Santoso (Senopati, Jaksel)</strong></span></div></div><div id="draftCheckoutModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md transition-opacity duration-300 opacity-0 pointer-events-none"><div class="relative w-full max-w-xl mx-4 bg-surface-container-low border border-slate-700 rounded-2xl shadow-[0_4px_28px_rgba(0,0,0,0.7)] overflow-hidden transition-all duration-300 transform scale-95"><div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container border-b border-[#252a36]"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[22px]">shopping_cart_checkout</span><h3 class="font-headline-sm text-[18px] text-white font-bold">Preview Draft Checkout Instan</h3><span class="px-2 py-0.5 rounded-full bg-secondary-container/20 border border-secondary-container/40 text-secondary font-label-sm text-label-sm font-extrabold">TERISI OTOMATIS</span></div><button type="button" onclick="window.closeDraftCheckoutModal()" class="w-8 h-8 rounded-lg hover:bg-surface-container-high text-slate-400 hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="p-space-md flex flex-col gap-space-md"><div class="bg-surface-container border border-[#252a36] rounded-xl p-space-sm flex items-start gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary flex-shrink-0 mt-0.5"><span class="material-symbols-outlined text-[20px]">location_on</span></div><div class="flex-1 flex flex-col gap-0.5"><div class="flex items-center justify-between"><span class="font-label-md text-label-md text-white font-bold">Budi Santoso (+62 812-3456-7890)</span><span class="px-2 py-0.5 rounded bg-primary-container/20 text-tertiary font-label-sm text-label-sm font-bold">Rumah</span></div><p class="font-body-sm text-body-sm text-slate-300">Jl. Senopati Raya No. 42, Kebayoran Baru, Jakarta Selatan, DKI Jakarta 12190</p><p class="font-body-sm text-body-sm text-secondary font-medium mt-1">Catatan: Double box packaging rapi untuk kado ulang tahun.</p></div></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm"><div class="bg-surface-container border border-[#252a36] rounded-xl p-space-sm flex items-start gap-2.5"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary flex-shrink-0"><span class="material-symbols-outlined text-[18px]">local_shipping</span></div><div class="flex flex-col"><span class="font-label-sm text-label-sm text-slate-400">Pengiriman Terpilih</span><span class="font-label-md text-label-md text-white font-bold">SiCepat / JNE Instant Kilat</span><span class="font-label-sm text-label-sm text-tertiary font-bold">Gratis Bebas Ongkir (Hemat Rp 32.000)</span></div></div><div class="bg-surface-container border border-[#252a36] rounded-xl p-space-sm flex items-start gap-2.5"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary flex-shrink-0"><span class="material-symbols-outlined text-[18px]">qr_code_2</span></div><div class="flex flex-col"><span class="font-label-sm text-label-sm text-slate-400">Metode Pembayaran</span><span class="font-label-md text-label-md text-white font-bold">QRIS Instan Siap Bayar</span><span class="font-label-sm text-label-sm text-secondary font-bold">Diskon URBANLAUNCH -Rp 50.000</span></div></div></div><div class="bg-surface-container-lowest border border-[#252a36] rounded-xl p-space-sm flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-slate-400">Total Pembayaran Final (2 Item)</span><span class="font-headline-sm text-headline-sm text-white font-extrabold">Rp 599.000</span></div><span class="px-2.5 py-1 rounded bg-secondary-container/30 border border-secondary-container/50 text-secondary font-label-sm text-label-sm font-bold">Hemat Total Rp 250.000</span></div></div><div class="flex items-center justify-end gap-space-sm px-space-md py-space-sm bg-surface-container border-t border-[#252a36]"><button type="button" onclick="window.closeDraftCheckoutModal(); alert('Membuka formulir pengubahan data draft checkout...');" class="px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-slate-200 hover:text-white font-label-md text-label-md font-bold transition-all">Ubah Data</button><button type="button" onclick="if(window.playShoeesBeep) window.playShoeesBeep(1320); alert('Mengarahkan ke Gateway Pembayaran QRIS...'); window.closeDraftCheckoutModal();" class="px-5 py-2.5 rounded-lg bg-secondary-container hover:bg-pink-600 text-white font-label-md text-label-md font-extrabold flex items-center gap-1.5 shadow-[0_0_16px_rgba(224,4,96,0.6)] active:scale-95 transition-all">Lanjut Bayar Sekarang <span class="material-symbols-outlined text-[18px]">credit_card</span></button></div></div></div><script>window.showDraftToast = function() { const toast = document.getElementById('checkoutToast'); if (toast) { toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-[-12px]'); toast.classList.add('opacity-100', 'translate-y-0'); setTimeout(() => { toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-[-12px]'); toast.classList.remove('opacity-100', 'translate-y-0'); }, 4000); } }; window.openDraftCheckoutModal = function() { if (window.playShoeesBeep) window.playShoeesBeep(1120); window.showDraftToast(); const modal = document.getElementById('draftCheckoutModal'); if (modal) { modal.classList.remove('opacity-0', 'pointer-events-none'); modal.classList.add('opacity-100'); const inner = modal.querySelector('div.relative'); if (inner) { inner.classList.remove('scale-95'); inner.classList.add('scale-100'); } } }; window.closeDraftCheckoutModal = function() { const modal = document.getElementById('draftCheckoutModal'); if (modal) { modal.classList.add('opacity-0', 'pointer-events-none'); modal.classList.remove('opacity-100'); const inner = modal.querySelector('div.relative'); if (inner) { inner.classList.add('scale-95'); inner.classList.remove('scale-100'); } } };</script></body></html>

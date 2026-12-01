@@ -98,7 +98,14 @@ export default function UserOrdersPage() {
                 const items = Array.isArray(order.items_json)
                   ? order.items_json
                   : typeof order.items_json === 'string'
-                  ? JSON.parse(order.items_json || '[]')
+                  ? (() => {
+                      try {
+                        const parsed = JSON.parse(order.items_json || '[]');
+                        return Array.isArray(parsed) ? parsed : [];
+                      } catch {
+                        return [];
+                      }
+                    })()
                   : [];
 
                 const adminWhatsapp = siteConfig.contact.whatsappNumber || '628980309200';
